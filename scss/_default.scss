@@ -486,17 +486,26 @@ iframe[src*="vimeo"] {
   line-height: 1;
 
   &--inline {
-    margin-left: 4px;
-    color: $orange;
+    margin-left: 6px;
+    vertical-align: -0.15em;
+    color: currentColor;
   }
 
   &--social {
-    display: block;
+    // Footer badge: white disc with orange Lucide glyph, sized like the old filled icons
+    box-sizing: content-box;
+    width: 14px;
+    height: 14px;
+    padding: 5px;
+    border-radius: 50%;
+    background-color: #fff;
+    color: $orange;
+    stroke-width: 3.4; // keep a ~2px visual stroke when the 24px grid renders at 14px
   }
 
   &--contact {
-    margin-right: 4px;
-    vertical-align: -3px;
+    margin-right: 6px;
+    vertical-align: -0.2em;
     color: $orange;
   }
 }
