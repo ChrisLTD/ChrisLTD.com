@@ -8,6 +8,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "links": "node tests/links/check.mjs",
+    "links:internal": "node tests/links/internal.mjs",
     "visual:baseline": "node tests/visual/snap.mjs --mode=baseline",
     "visual:check": "node tests/visual/snap.mjs --mode=check"
   },

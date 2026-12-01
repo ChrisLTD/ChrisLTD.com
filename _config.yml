@@ -8,9 +8,7 @@ destination: ./_site
 plugins_dir: ./_plugins
 
 future: false # publish posts dated into the future
-# Anything that is not part of the published site. `styles.html` is the
-# lorem-ipsum style guide for the visual tests; `_config_dev.yml` (used by
-# start.sh) puts it back for local work.
+# Anything that is not part of the published site.
 exclude:
   - resources
   - deploy.sh
@@ -26,7 +24,6 @@ exclude:
   - netlify.toml
   - vercel.json
   - tests
-  - styles.html
   - fonts/LibreFranklin-LICENSE.txt
 # Netlify / Cloudflare Pages config; copied verbatim to _site/
 include: [_headers, _redirects]

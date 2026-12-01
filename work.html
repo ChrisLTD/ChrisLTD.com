@@ -23,8 +23,9 @@ description: Apps Chris Johnson has built, plus selected client and agency work 
   <ul class="work_list">
     {% for item in site.data.work.open_source %}
     <li>
-      {% if item.url %}<a href="{{ item.url }}">{{ item.title }}</a>{% else %}<b>{{ item.title }}</b>{% endif %}: {{
-      item.description }}
+      {% if item.url %}<a href="{{ item.url | escape }}">{{ item.title | escape }}</a>{% else %}<b
+        >{{ item.title | escape }}</b
+      >{% endif %}: {{ item.description }}
     </li>
     {% endfor %}
   </ul>

@@ -12,7 +12,7 @@ npm install
 
 # 1. Establish a baseline from the current site. Do this on a clean branch
 #    (usually master) BEFORE the changes you want to inspect.
-bundle exec jekyll serve --config _config.yml,_config_dev.yml --port=8080 &
+bundle exec jekyll serve --unpublished --port=8080 &
 npm run visual:baseline
 
 # 2. Apply your changes, rebuild, then diff:

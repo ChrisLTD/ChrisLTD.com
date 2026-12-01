@@ -16,7 +16,7 @@ Deploys as a static site. Redirects live in `_redirects` (Netlify / Cloudflare P
 
 ```sh
 bundle install
-bash start.sh                 # jekyll serve with _config_dev.yml, --drafts, port 8080, livereload
+bash start.sh                 # jekyll serve with --drafts --unpublished, port 8080, livereload
 ```
 
 For a one-shot production build:
@@ -91,7 +91,7 @@ npm run visual:check           # diff against the baselines; opens report.html
 
 Baselines are gitignored. Generate them locally against whatever "before" state you want to compare to.
 
-`npm run links` checks every external link in `_posts/` and lists the dead ones (needs open network access).
+`npm run links:internal` checks every internal link in the built `_site/` and works offline. `npm run links` checks the external links in `_posts/` and lists the dead ones (needs open network access).
 
 ## Deployment
 

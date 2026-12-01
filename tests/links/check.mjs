@@ -3,9 +3,11 @@
 //   npm run links            # check every http(s) link in _posts/
 //   npm run links -- 2017    # only posts whose path contains "2017"
 //
-// Needs open network access. Prints links that look dead (404/410, DNS or
-// connection failure) and, separately, ones it could not judge (403/429,
-// timeouts: often bot protection rather than rot). Exits 1 if any are dead.
+// Internal links are covered by `npm run links:internal` (internal.mjs).
+// Needs open network access. Prints links that look dead (404/410, or a
+// domain that no longer resolves) and, separately, ones it could not judge
+// (403/429, timeouts, refused connections: often bot protection rather
+// than rot). Exits 1 if any are dead.
 // For a dead link, look for a snapshot at https://web.archive.org/web/<url>.
 
 import { readdir, readFile } from "node:fs/promises";
@@ -28,7 +30,13 @@ async function* walk(dir) {
 const links = new Map(); // url -> [files]
 for await (const file of walk(ROOT)) {
   if (filter && !file.includes(filter)) continue;
-  const text = await readFile(file, "utf8");
+  // Front matter and code samples hold URLs that are not links (localhost,
+  // example hosts, API endpoints), so drop them before scanning.
+  const text = (await readFile(file, "utf8"))
+    .replace(/^---\n[\s\S]*?\n---\n/, "")
+    .replace(/^(```|~~~)[\s\S]*?^\1.*$/gm, "")
+    .replace(/^(?: {4}|\t).*$/gm, "")
+    .replace(/`[^`\n]+`/g, "");
   for (const match of text.matchAll(/https?:\/\/[^\s)\]"'<>]+/g)) {
     const url = match[0].replace(/[.,;:]+$/, "");
     if (!links.has(url)) links.set(url, []);
@@ -56,8 +64,9 @@ async function check(url) {
     return { verdict: "ok" };
   } catch (error) {
     const code = error.cause?.code ?? error.name;
-    const gone = ["ENOTFOUND", "ECONNREFUSED", "EAI_AGAIN"].includes(code);
-    return { verdict: gone ? "dead" : "unsure", detail: code };
+    // Only a missing domain is treated as dead. Refused connections and
+    // temporary DNS failures (EAI_AGAIN) can be a host having a bad day.
+    return { verdict: code === "ENOTFOUND" ? "dead" : "unsure", detail: code };
   }
 }
 
