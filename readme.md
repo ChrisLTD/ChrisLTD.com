@@ -42,6 +42,7 @@ img/, fonts/    Static assets (img/work/ holds the Work page thumbnails;
                 fonts/ holds the self-hosted Libre Franklin files)
 _data/work.yml  Entries for the Work page and the homepage grid
 _redirects      Netlify / Cloudflare Pages redirects
+_archive/       Unpublished screenshots from the old Portfolio and Projects pages
 _config.yml     Jekyll config (permalinks, sass, jekyll-archives, …)
 .htaccess       Apache redirects, cache headers, and security headers
 ```
