@@ -2,6 +2,18 @@
   @include hide;
 }
 
+// Skip link: offscreen until a keyboard user tabs to it.
+#accessibility a:focus {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 100;
+  padding: 6px 12px;
+  border-radius: 4px;
+  background: #fff;
+  color: $bodycolor;
+}
+
 .desktop_only {
   display: none;
 

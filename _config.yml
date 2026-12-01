@@ -8,8 +8,23 @@ destination: ./_site
 plugins_dir: ./_plugins
 
 future: false # publish posts dated into the future
-exclude: [resources, deploy.sh, deploy_example.sh, localtest.sh, Gemfile.lock, Gemfile, readme.md]
-include: [_headers] # Cloudflare Pages security headers; copied verbatim to _site/
+exclude:
+  - resources
+  - deploy.sh
+  - deploy_example.sh
+  - localtest.sh
+  - start.sh
+  - Gemfile
+  - Gemfile.lock
+  - readme.md
+  - TODO.md
+  - package.json
+  - package-lock.json
+  - node_modules
+  - tests
+  - netlify.toml
+  - vercel.json
+include: [_headers, _redirects] # Netlify headers and redirects; copied verbatim to _site/
 
 markdown: kramdown
 highlighter: rouge
@@ -22,6 +37,7 @@ sass:
 # Plugins
 plugins:
   - jekyll-archives
+  - jekyll-sitemap
 
 # Jekyll Archives
 jekyll-archives:
