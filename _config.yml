@@ -54,10 +54,10 @@ jekyll-archives:
     category: /blog/category/:name/
 
 # Custom
-title: Chris Johnson - Frontend Engineer in NYC
-description: Chris Johnson is a Frontend Engineer in NYC. This is his work and blog.
+title: Chris Johnson - Lead Frontend Engineer in NYC
+description: Chris Johnson is a Lead Frontend Engineer in NYC. This is his work and blog.
 og_image: /img/og.png # default share image; override per page with `image:`
-tagline: Engineer in NYC
+tagline: Lead Frontend Engineer in NYC
 author: Chris Johnson
 feed_url: /blog/feed.xml
 # Feed <guid>s were minted on the apex domain. They are identifiers, not
