@@ -1,6 +1,6 @@
 # ChrisLTD.com
 
-Source for [chrisltd.com](https://chrisltd.com), a personal portfolio + blog by [Chris Johnson](https://chrisltd.com/).
+Source for [chrisltd.com](https://chrisltd.com), a personal work + blog site by [Chris Johnson](https://chrisltd.com/).
 
 ## Stack
 
@@ -10,13 +10,13 @@ Source for [chrisltd.com](https://chrisltd.com), a personal portfolio + blog by 
 - **Dart Sass** via `jekyll-sass-converter`, no separate build step.
 - **Zero client-side JavaScript.** No jQuery, no bundler, no minifier.
 
-Deploys as a static site. Server-side config (redirects, cache headers, HSTS, X-Frame-Options, etc.) lives in `.htaccess`.
+Deploys as a static site. Redirects live in `_redirects` (Netlify / Cloudflare Pages), mirrored in `.htaccess` and `vercel.json`; security headers live in `_headers`.
 
 ## Local dev
 
 ```sh
 bundle install
-bash start.sh                 # bundle exec jekyll serve --drafts --port=8080 --livereload
+bash start.sh                 # jekyll serve with _config_dev.yml, --drafts, port 8080, livereload
 ```
 
 For a one-shot production build:
@@ -38,7 +38,10 @@ _drafts/        Unpublished posts (require --drafts to render)
 _plugins/       Ruby Jekyll plugins (footnote helpers, RSS URL rewriter)
 scss/           SCSS partials; scss/styles.scss is the entry point that
                 Jekyll compiles to _site/css/styles.css
-img/, portfolio/, projects/, fonts/  Static asset directories
+img/, fonts/    Static assets (img/work/ holds the Work page thumbnails;
+                fonts/ holds the self-hosted Libre Franklin files)
+_data/work.yml  Entries for the Work page and the homepage grid
+_redirects      Netlify / Cloudflare Pages redirects
 _config.yml     Jekyll config (permalinks, sass, jekyll-archives, …)
 .htaccess       Apache redirects, cache headers, and security headers
 ```
@@ -69,7 +72,10 @@ puts "hello"
 
 - `class`: string appended to the `<body>` tag. Used by the default layout for menu highlighting (e.g. `class: about` marks the About nav item active).
 - `title`: page title; also used in the browser tab and `<meta property="og:title">`.
-- `excerpt`: used for `<meta name="description">` and OG description when set.
+- `description`: used for `<meta name="description">` and the OG description. Posts fall back to their excerpt (first paragraph); everything else falls back to `site.description`.
+- `image`: share image path for `og:image`; defaults to `site.og_image` (`/img/og.png`).
+- `noindex: true`: emits a robots noindex tag instead of a canonical link. Pair with `sitemap: false`.
+- `permalink`: top-level pages set an extensionless permalink (`/about`, `/work`) so canonical URLs, `og:url` and the sitemap match the URLs the host serves.
 
 ## Testing
 

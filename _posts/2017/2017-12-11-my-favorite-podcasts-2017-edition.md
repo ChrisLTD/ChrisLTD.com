@@ -35,4 +35,4 @@ My favorite podcasts of 2017, in no particular order:
 
 ## Past picks
 
-This is my fifth year writing up my favorite podcasts. If you’re curious, you can read the lists from [2016](/blog/2016/12/my-favorite-podcasts-2016-edition), [2015](/blog/2015/12/my-favorite-podcasts-2015-edition), [2014](/blog/2014/12/my-favorite-podcasts-2014-edition) and [2013](/blog/2013/10/my-favorite-podcasts-2013-edition).
+This is my fifth year writing up my favorite podcasts. If you’re curious, you can read the lists from [2016](/blog/2016/12/favorite-podcasts/), [2015](/blog/2015/12/favorite-podcasts/), [2014](/blog/2014/12/favorite-podcasts/) and [2013](/blog/2013/10/favorite-podcasts/).

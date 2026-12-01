@@ -1,0 +1,75 @@
+---
+layout: default
+title: Work
+class: work
+permalink: /work
+description: Apps Chris Johnson has built, plus selected client and agency work from 2008 to 2021.
+---
+
+<h1>{{ page.title }}</h1>
+
+<section class="work_section">
+  <h2>Apps</h2>
+  {% include work_grid.html items=site.data.work.apps %}
+</section>
+
+<section class="work_section">
+  <h2>Earlier work, 2008–2021</h2>
+  {% include work_grid.html items=site.data.work.clients %}
+</section>
+
+<section class="work_section">
+  <h2>Open source, archived</h2>
+  <ul class="work_list">
+    {% for item in site.data.work.open_source %}
+    <li>
+      {% if item.url %}<a href="{{ item.url }}">{{ item.title }}</a>{% else %}<b>{{ item.title }}</b>{% endif %}: {{
+      item.description }}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="work_section work__clients-list">
+  <h2>Clients</h2>
+  <ul>
+    <li>Justworks</li>
+    <li>The University of North Carolina at Chapel Hill</li>
+    <li>Two Sigma IQ</li>
+    <li>Parker</li>
+    <li>Ogilvy &amp; Mather</li>
+    <li>Blue Cross and Blue Shield</li>
+    <li>Michelin</li>
+    <li>Duke University</li>
+    <li>North Carolina Museum of Art</li>
+    <li>American Express</li>
+    <li>IGN</li>
+    <li>R+M</li>
+    <li>Sideways NYC</li>
+    <li>Cree Lighting</li>
+    <li>MetaMetrics</li>
+    <li>Scott Health &amp; Safety</li>
+    <li>PPD</li>
+    <li>Novella Clinical</li>
+    <li>Lonerider Brewing</li>
+    <li>Elevation Burger</li>
+    <li>Sarah Lee Guthrie and Johnny Irion</li>
+    <li>Top of the Hill Restaurant and Distillery</li>
+    <li>Franklin Hotel</li>
+    <li>Image Space Incorporated</li>
+    <li>Piedmont Health</li>
+    <li>Doe &amp; Ingalls</li>
+    <li>Peak, Swirles &amp; Cavallito Properties</li>
+    <li>Dunwell</li>
+    <li>LabCorp</li>
+    <li>Arcade CG</li>
+    <li>SBE</li>
+    <li>Radius TWC</li>
+    <li>Responsify</li>
+    <li>Pave</li>
+    <li>The Pallet Alliance</li>
+    <li>Koroberi</li>
+    <li>Integral</li>
+    <li>VMG Creative</li>
+  </ul>
+</section>

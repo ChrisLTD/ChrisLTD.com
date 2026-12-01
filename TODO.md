@@ -35,11 +35,6 @@ contained.
   `<main>` element rather than rewrite the four CSS rules. Drop the role
   attribute once those selectors are flipped to `main`.
 
-- **Dead portfolio filter UI**: The Development / Design filter buttons
-  in `portfolio.html` are wrapped in `{% comment %}`. Either build a
-  vanilla-JS filter (~20 lines) or delete the dormant block and the
-  `f-development` / `f-design` classes on each article.
-
 - **Wufoo contact form**: Still hosted externally. Replacing with a
   self-hosted form or a Formspree-style alternative was explicitly
   out of scope.

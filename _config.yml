@@ -8,8 +8,28 @@ destination: ./_site
 plugins_dir: ./_plugins
 
 future: false # publish posts dated into the future
-exclude: [resources, deploy.sh, deploy_example.sh, localtest.sh, Gemfile.lock, Gemfile, readme.md]
-include: [_headers] # Cloudflare Pages security headers; copied verbatim to _site/
+# Anything that is not part of the published site. `styles.html` is the
+# lorem-ipsum style guide for the visual tests; `_config_dev.yml` (used by
+# start.sh) puts it back for local work.
+exclude:
+  - resources
+  - deploy.sh
+  - deploy_example.sh
+  - localtest.sh
+  - start.sh
+  - Gemfile
+  - Gemfile.lock
+  - readme.md
+  - TODO.md
+  - package.json
+  - package-lock.json
+  - netlify.toml
+  - vercel.json
+  - tests
+  - styles.html
+  - fonts/LibreFranklin-LICENSE.txt
+# Netlify / Cloudflare Pages config; copied verbatim to _site/
+include: [_headers, _redirects]
 
 markdown: kramdown
 highlighter: rouge
@@ -22,6 +42,7 @@ sass:
 # Plugins
 plugins:
   - jekyll-archives
+  - jekyll-sitemap
 
 # Jekyll Archives
 jekyll-archives:
@@ -34,7 +55,8 @@ jekyll-archives:
 
 # Custom
 title: Chris Johnson - Frontend Engineer in NYC
-description: Chris Johnson is a Frontend Engineer in NYC. This is his portfolio and blog.
+description: Chris Johnson is a Frontend Engineer in NYC. This is his work and blog.
+og_image: /img/og.png # default share image; override per page with `image:`
 tagline: Engineer in NYC
 author: Chris Johnson
 feed_url: /blog/feed.xml

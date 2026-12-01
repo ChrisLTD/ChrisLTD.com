@@ -3,7 +3,7 @@ layout: post
 title: Site overhaul
 ---
 
-After a considerable amount of work, I’ve updated this site’s design and added standalone pages for my [portfolio](/portfolio), [projects](/projects), and [bio](/about)[^ps].
+After a considerable amount of work, I’ve updated this site’s design and added standalone pages for my [portfolio](/work), [projects](/work), and [bio](/about)[^ps].
 
 This is what the site looked like before:
 

@@ -1,0 +1,14 @@
+<ul class="work_grid">
+  {% for item in include.items %}
+  <li class="work_grid__item">
+    <img src="{{ item.image }}" loading="lazy" alt="{{ item.alt }}" />
+    <h3 class="work_grid__title">
+      {% if item.url %}<a href="{{ item.url }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}
+    </h3>
+    {% if item.date %}
+    <div class="work_grid__date">{{ item.date }}</div>
+    {% endif %}
+    <p class="work_grid__meta">{{ item.type }} · {{ item.role }}</p>
+  </li>
+  {% endfor %}
+</ul>

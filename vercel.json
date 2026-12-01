@@ -4,6 +4,12 @@
   "buildCommand": "bundle exec jekyll build",
   "outputDirectory": "_site",
   "installCommand": "bundle install",
+  "redirects": [
+    { "source": "/blog/feed", "destination": "/blog/feed.xml", "permanent": true },
+    { "source": "/blog/feed/", "destination": "/blog/feed.xml", "permanent": true },
+    { "source": "/portfolio", "destination": "/work", "permanent": true },
+    { "source": "/projects", "destination": "/work", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",
