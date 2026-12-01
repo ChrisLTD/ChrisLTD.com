@@ -75,8 +75,3 @@ open_source:
   - title: TextExpander Snippets
     url: https://github.com/ChrisLTD/textexpander_snippets
     description: Custom snippets for TextExpander
-  # The old card linked to the TextExpander repo by mistake; add the real
-  # repo URL here if one exists.
-  - title: Fever iPad Theme
-    url:
-    description: Fever iPhone theme modified for the iPad screen
