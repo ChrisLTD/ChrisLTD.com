@@ -825,8 +825,8 @@ form.wufoo {
       position: absolute;
       top: 57px;
       left: 0;
-      width: 330px; // logo width; keeps the tagline's right edge under the logo's
-      text-align: right;
+      width: 330px; // logo width; centers the tagline under the logo
+      text-align: center;
     }
 
     .main_nav {
