@@ -24,31 +24,31 @@ clients:
   - title: Justworks
     image: /img/work/justworks.jpg
     alt: Screenshot of Justworks
-    date: "2017–2021"
+    date: "2015–2021"
     type: Website
     role: Ruby on Rails and React developer
   - title: Integral
     image: /img/work/integral.jpg
     alt: Screenshot of Integral
-    date:
+    date: "2020"
     type: Website
     role: WordPress developer and information architect
   - title: sbe.com
     image: /img/work/sbe.jpg
     alt: Screenshot of sbe.com
-    date:
+    date: "2014"
     type: Website
     role: Developer of responsive HTML/CSS templates, JavaScript modules and WordPress backend functionality
   - title: UNC Marine Sciences
     image: /img/work/marine-sciences.jpg
     alt: Screenshot of the UNC Marine Sciences site
-    date:
+    date: "2012"
     type: Website
     role: Designer, developer of HTML/CSS templates, and information architect
   - title: FYI Carolina
     image: /img/work/fyi-carolina-email.jpg
     alt: Screenshot of the FYI Carolina email template
-    date:
+    date: "2010"
     type: Email
     role: Designer and developer of HTML email template
 
