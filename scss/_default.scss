@@ -859,7 +859,7 @@ iframe[src*="vimeo"] {
 
 .work_grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1fr;
   gap: $gutter;
   @include vertical_list;
 
@@ -879,7 +879,6 @@ iframe[src*="vimeo"] {
 
 // The homepage grid sits in a two-thirds column.
 .home .work_grid {
-  grid-template-columns: 1fr;
   margin-bottom: $gutter;
 
   @include respond-to("tablet") {
