@@ -37,8 +37,10 @@ class: home
   <aside class="col-1-3">
     <h1><a href="/blog">Blog posts</a></h1>
 
+    {% comment %} Yearly media diet posts are off-topic here; they stay on /blog and in the feed. {% endcomment %}
     <ul class="link_list">
-      {% for post in site.posts limit:4 %}
+      {% assign shown = 0 %} {% for post in site.posts %} {% unless post.categories contains "media-diet" %} {% if shown
+      < 3 %} {% assign shown = shown | plus: 1 %}
       <li>
         <a href="{{ post.url }}">
           <h3>
@@ -48,8 +50,10 @@ class: home
           {{ post.content | strip_html | truncatewords: 16, ' &hellip;' }}
         </a>
       </li>
-      {% endfor %}
+      {% endif %} {% endunless %} {% endfor %}
     </ul>
+
+    <p>Also: my <a href="/blog/category/media-diet/">yearly media diet</a>.</p>
 
     <a href="/blog" class="button button_small">Read more blog posts {% include icons/arrow-right.svg %}</a>
   </aside>
