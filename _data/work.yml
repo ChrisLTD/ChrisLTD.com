@@ -21,18 +21,18 @@ apps:
     url: https://secondbrowser.com
 
 clients:
-  - title: Parker
-    image: /img/work/parker.jpg
-    alt: Parker analytics dashboard showing profit and loss, cash and credit panels
-    date: "2022–2025"
-    type: Web app
-    role: Lead frontend engineer
   - title: Justworks
     image: /img/work/justworks.jpg
     alt: Screenshot of Justworks
     date: "2015–2021"
     type: Website
     role: Ruby on Rails and React developer
+  - title: Parker
+    image: /img/work/parker.jpg
+    alt: Parker analytics dashboard showing profit and loss, cash and credit panels
+    date: "2022–2025"
+    type: Web app
+    role: Lead frontend engineer
   - title: Integral
     image: /img/work/integral.jpg
     alt: Screenshot of Integral
