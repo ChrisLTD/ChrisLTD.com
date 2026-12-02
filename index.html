@@ -40,7 +40,7 @@ class: home
     {% comment %} Yearly media diet posts are off-topic here; they stay on /blog and in the feed. {% endcomment %}
     <ul class="link_list">
       {% assign shown = 0 %} {% for post in site.posts %} {% unless post.categories contains "media-diet" %} {% if shown
-      < 3 %} {% assign shown = shown | plus: 1 %}
+      < 4 %} {% assign shown = shown | plus: 1 %}
       <li>
         <a href="{{ post.url }}">
           <h3>
