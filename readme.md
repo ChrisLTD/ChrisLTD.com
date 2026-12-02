@@ -65,6 +65,18 @@ Fenced code blocks use standard triple-backtick markdown:
 puts "hello"
 ```</pre>
 
+## Case studies
+
+Case studies live in `work/` and use the `case-study` layout, which renders the `summary`, `company`, `role`,
+`period`, `team`, `stack`, and `results` front matter. Drafts carry `published: false`, so they are left out of
+normal builds. Preview them with:
+
+```
+bundle exec jekyll serve --unpublished --port=8080
+```
+
+Remove `published: false` to publish a page. Search for `TK` before you do.
+
 ## Front matter conventions
 
 - `class`: string appended to the `<body>` tag. Used by the default layout for menu highlighting (e.g. `class: about` marks the About nav item active).
