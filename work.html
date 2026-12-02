@@ -18,19 +18,6 @@ description: Apps Chris Johnson has built, plus selected client and agency work 
   {% include work_grid.html items=site.data.work.clients %}
 </section>
 
-<section class="work_section">
-  <h2>Open source, archived</h2>
-  <ul class="work_list">
-    {% for item in site.data.work.open_source %}
-    <li>
-      {% if item.url %}<a href="{{ item.url | escape }}">{{ item.title | escape }}</a>{% else %}<b
-        >{{ item.title | escape }}</b
-      >{% endif %}: {{ item.description }}
-    </li>
-    {% endfor %}
-  </ul>
-</section>
-
 <section class="work_section work__clients-list">
   <h2>Clients</h2>
   <ul>
@@ -72,5 +59,18 @@ description: Apps Chris Johnson has built, plus selected client and agency work 
     <li>Koroberi</li>
     <li>Integral</li>
     <li>VMG Creative</li>
+  </ul>
+</section>
+
+<section class="work_section">
+  <h2>Open source (archived)</h2>
+  <ul class="work_list">
+    {% for item in site.data.work.open_source %}
+    <li>
+      {% if item.url %}<a href="{{ item.url | escape }}">{{ item.title | escape }}</a>{% else %}<b
+        >{{ item.title | escape }}</b
+      >{% endif %}: {{ item.description }}
+    </li>
+    {% endfor %}
   </ul>
 </section>
