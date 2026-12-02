@@ -2,6 +2,14 @@
   @include hide;
 }
 
+.desktop_only {
+  display: none;
+
+  @include respond-to("tablet") {
+    display: block;
+  }
+}
+
 .remove {
   display: none;
 }
