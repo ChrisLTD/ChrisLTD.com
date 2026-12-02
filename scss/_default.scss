@@ -864,6 +864,10 @@ iframe[src*="vimeo"] {
   @include vertical_list;
 
   @include respond-to("tablet") {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include respond-to("tablet-large") {
     grid-template-columns: repeat(3, 1fr);
   }
 
