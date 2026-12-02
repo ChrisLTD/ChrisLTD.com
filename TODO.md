@@ -34,7 +34,3 @@ contained.
   `[role="main"]`. Phase 1 kept the redundant `role="main"` on the new
   `<main>` element rather than rewrite the four CSS rules. Drop the role
   attribute once those selectors are flipped to `main`.
-
-- **Wufoo contact form**: Still hosted externally. Replacing with a
-  self-hosted form or a Formspree-style alternative was explicitly
-  out of scope.
