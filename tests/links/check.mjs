@@ -1,46 +1,71 @@
-// External link checker for blog posts.
+// External link checker. Needs open network access.
 //
-//   npm run links            # check every http(s) link in _posts/
-//   npm run links -- 2017    # only posts whose path contains "2017"
+//   bundle exec jekyll build && npm run links
+//   npm run links -- blog/2017      # only pages whose path contains "blog/2017"
+//
+// Reads the built site in _site/ and checks every external <a href>,
+// <img src> and <iframe src>. Working from rendered HTML rather than the
+// Markdown source means URLs are exactly what a reader would click, and
+// code samples (<pre>, <code>) are easy to leave out.
+//
+// Prints links that look dead (404/410, or a domain that no longer
+// resolves) and, separately, ones it could not judge (403/429, timeouts,
+// refused connections: often bot protection rather than rot). Exits 1 if
+// any are dead. For a dead link, look for a snapshot at
+// https://web.archive.org/web/<url>.
 //
 // Internal links are covered by `npm run links:internal` (internal.mjs).
-// Needs open network access. Prints links that look dead (404/410, or a
-// domain that no longer resolves) and, separately, ones it could not judge
-// (403/429, timeouts, refused connections: often bot protection rather
-// than rot). Exits 1 if any are dead.
-// For a dead link, look for a snapshot at https://web.archive.org/web/<url>.
 
+import { existsSync } from "node:fs";
 import { readdir, readFile } from "node:fs/promises";
-import { join } from "node:path";
+import { join, relative } from "node:path";
 
-const ROOT = "_posts";
+const SITE = "_site";
+const OWN_HOSTS = new Set(["chrisltd.com", "www.chrisltd.com"]);
 const CONCURRENCY = 8;
 const TIMEOUT_MS = 15000;
 const UA = "Mozilla/5.0 (compatible; link-check)";
+const MAX_PAGES_SHOWN = 3;
 const filter = process.argv[2];
 
 async function* walk(dir) {
   for (const entry of await readdir(dir, { withFileTypes: true })) {
     const path = join(dir, entry.name);
     if (entry.isDirectory()) yield* walk(path);
-    else if (path.endsWith(".md")) yield path;
+    else if (path.endsWith(".html")) yield path;
   }
 }
 
-const links = new Map(); // url -> [files]
-for await (const file of walk(ROOT)) {
-  if (filter && !file.includes(filter)) continue;
-  // Front matter and code samples hold URLs that are not links (localhost,
-  // example hosts, API endpoints), so drop them before scanning.
-  const text = (await readFile(file, "utf8"))
-    .replace(/^---\n[\s\S]*?\n---\n/, "")
-    .replace(/^(```|~~~)[\s\S]*?^\1.*$/gm, "")
-    .replace(/^(?: {4}|\t).*$/gm, "")
-    .replace(/`[^`\n]+`/g, "");
-  for (const match of text.matchAll(/https?:\/\/[^\s)\]"'<>]+/g)) {
-    const url = match[0].replace(/[.,;:]+$/, "");
-    if (!links.has(url)) links.set(url, []);
-    links.get(url).push(file);
+const decode = (value) =>
+  value
+    .replace(/&amp;/g, "&")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">");
+
+if (!existsSync(SITE)) {
+  console.error(`${SITE}/ not found. Run "bundle exec jekyll build" first.`);
+  process.exit(2);
+}
+
+const links = new Map(); // url -> Set of pages
+for await (const file of walk(SITE)) {
+  const page = relative(SITE, file);
+  if (filter && !page.includes(filter)) continue;
+  const html = (await readFile(file, "utf8")).replace(/<(pre|code|script|style)\b[\s\S]*?<\/\1>/gi, "");
+  for (const match of html.matchAll(/<(?:a|img|iframe)\b[^>]*?\s(?:href|src)=(?:"([^"]*)"|'([^']*)')/gi)) {
+    const url = decode(match[1] ?? match[2]).trim();
+    if (!/^https?:\/\//i.test(url)) continue;
+    let host;
+    try {
+      host = new URL(url).hostname;
+    } catch {
+      continue; // not a usable URL
+    }
+    if (OWN_HOSTS.has(host)) continue;
+    if (!links.has(url)) links.set(url, new Set());
+    links.get(url).add(page);
   }
 }
 
@@ -92,7 +117,10 @@ for (const [verdict, heading] of [
   console.log(`\n${heading}: ${results[verdict].length}`);
   for (const { url, detail } of results[verdict].sort((a, b) => a.url.localeCompare(b.url))) {
     console.log(`  [${detail}] ${url}`);
-    for (const file of new Set(links.get(url))) console.log(`      ${file}`);
+    // Post pages first: the same link also appears on index and category pages.
+    const pages = [...links.get(url)].sort((a, b) => b.split("/").length - a.split("/").length);
+    for (const page of pages.slice(0, MAX_PAGES_SHOWN)) console.log(`      ${page}`);
+    if (pages.length > MAX_PAGES_SHOWN) console.log(`      … and ${pages.length - MAX_PAGES_SHOWN} more`);
   }
 }
 

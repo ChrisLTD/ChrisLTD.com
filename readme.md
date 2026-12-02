@@ -91,7 +91,7 @@ npm run visual:check           # diff against the baselines; opens report.html
 
 Baselines are gitignored. Generate them locally against whatever "before" state you want to compare to.
 
-`npm run links:internal` checks every internal link in the built `_site/` and works offline. `npm run links` checks the external links in `_posts/` and lists the dead ones (needs open network access).
+`npm run links:internal` checks every internal link in the built `_site/` and works offline. `npm run links` checks every external link in the built site and lists the dead ones (needs open network access).
 
 ## Deployment
 
