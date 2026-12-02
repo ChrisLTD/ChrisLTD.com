@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Testing for input placeholder support in Javascript
+categories: dev
 ---
 
 HTML5 brought us the ability to [natively set placeholder values](http://diveintohtml5.info/forms.html#placeholder) inside form inputs. However, we do need fallbacks for old browsers that don’t [support the placeholder attribute](http://caniuse.com/input-placeholder), and that means checking for support with Javascript.

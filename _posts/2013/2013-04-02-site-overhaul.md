@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Site overhaul
+categories: dev design
 ---
 
 After a considerable amount of work, I’ve updated this site’s design and added standalone pages for my [portfolio](/work), [projects](/work), and [bio](/about)[^ps].

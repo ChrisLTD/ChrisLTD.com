@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iPad Safari split view and Second Browser
+categories: tech
 ---
 
 At WWDC today, [Apple announced](http://www.apple.com/newsroom/2016/06/apple-previews-ios-10-biggest-ios-release-ever.html) when iOS 10 is released you’ll be able to run two Safari tabs in split view on the iPad:

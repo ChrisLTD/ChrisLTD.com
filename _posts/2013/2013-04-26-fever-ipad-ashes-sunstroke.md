@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Fever iPad Apps: Ashes and Sunstroke"
+categories: tech
 ---
 
 When I created an [iPad theme](http://github.com/ChrisLTD/fever_ipad_theme) for [Fever](http://feedafever.com/), I meant it as stop-gap solution until someone released a proper iPad app. Yesterday my theme, thankfully, became obsolete when two such apps hit the App Store: [Ashes](https://itunes.apple.com/us/app/ashes-for-fever/id637978723?mt=8&partnerId=30&siteID=cxyf8xxWmGo) and [Sunstroke](https://itunes.apple.com/us/app/sunstroke/id488564806?mt=8&partnerId=30&siteID=cxyf8xxWmGo).

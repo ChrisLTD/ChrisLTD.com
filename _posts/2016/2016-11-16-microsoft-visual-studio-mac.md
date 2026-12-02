@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Microsoft Visual Studio for Mac
+categories: tech
 ---
 
 It’s interesting that at a time when Apple’s own Mac software is going stale, Microsoft is betting big on the Mac.

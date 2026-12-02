@@ -1,6 +1,7 @@
 ---
 layout: post
 title: FCC Chairman supports net neutrality for wired and mobile networks
+categories: tech
 ---
 
 [FCC](http://en.wikipedia.org/wiki/Federal_Communications_Commission) Chairman Tom Wheeler is [saying the right things about net neutrality](http://www.wired.com/2015/02/fcc-chairman-wheeler-net-neutrality/):

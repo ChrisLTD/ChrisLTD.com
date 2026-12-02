@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Funeral for Flash
+categories: tech
 ---
 
 [The Google Chrome team is finishing the job](https://chrome.googleblog.com/2016/08/flash-and-chrome.html) started by the iPhone in 2007:

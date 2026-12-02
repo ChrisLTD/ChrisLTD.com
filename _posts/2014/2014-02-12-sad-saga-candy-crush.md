@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The sad saga of Candy Crush
+categories: tech
 ---
 
 The maker of CandySwipe recently wrote an [open letter to the makers of Candy Crush](http://candyswipe.com/king.html):

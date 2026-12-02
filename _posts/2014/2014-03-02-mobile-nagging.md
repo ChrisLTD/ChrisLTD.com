@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Mobile nagging
+categories: tech design
 ---
 
 ![Permissions requests and mobile version request](/blog/images/2014/03/app-nags.jpg)

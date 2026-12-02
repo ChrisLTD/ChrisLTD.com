@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Odd IE8 PNG problem
+categories: dev
 ---
 
 When building this site, I came across an interesting issue in IE8. My PNG logo wouldn’t load. Strangely, the PNG file loaded fine in IE7 and IE9. The internet is filled with complaints about IE8[^ie8] and PNGs, but none of the fixes I tried helped.

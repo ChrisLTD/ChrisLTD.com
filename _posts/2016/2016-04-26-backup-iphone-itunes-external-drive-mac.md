@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Backup iPhone to an external drive with iTunes on a Mac
+categories: tech
 ---
 
 I’ve been having serious problems with my iPhone 6 battery [^batteryprobs], and before I take it to an Apple Store, I wanted to backup my phone using iTunes [^icloudbackup]. However, my Mac only has a 256GB hard drive, so space is at a premium. Rather than shuffle work files off, I tricked iTunes into backing up my phone data to an external disk using the power of [symlinks](https://gigaom.com/2011/04/27/how-to-create-and-use-symlinks-on-a-mac/).

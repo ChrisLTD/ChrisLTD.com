@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Ode to Cadbury Mini Eggs
+categories: life
 ---
 
 ![Cadbury Mini Eggs](/blog/images/2016/04/cadbury-mini-eggs.jpg)

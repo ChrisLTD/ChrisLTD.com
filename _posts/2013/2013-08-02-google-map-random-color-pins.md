@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Generating a Google Map with multiple markers and info windows
+categories: dev
 ads: true
 ---
 

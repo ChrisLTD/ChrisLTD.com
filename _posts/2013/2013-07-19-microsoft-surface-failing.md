@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Why the Microsoft Surface is failing
+categories: tech
 ---
 
 Yesterday [Microsoft announced](http://www.cbc.ca/news/business/story/2013/07/18/business-microsoft.html) it lost $900 million due to the dismal performance of their [Surface tablets](https://en.wikipedia.org/wiki/Microsoft_Surface). From what I’ve seen, the Surface should be a decent competitor in the tablet market. So why has it underperformed? I have a theory:

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Introducing Second Browser for iPad
+categories: dev
 ---
 
 [![Second Browser App Icon](/blog/images/2016/02/second-browser-icon.png)](https://itunes.apple.com/us/app/second-browser/id1061436721?ls=1&mt=8&at=11l5Li)

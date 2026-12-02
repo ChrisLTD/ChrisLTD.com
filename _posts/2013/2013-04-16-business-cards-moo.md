@@ -1,6 +1,7 @@
 ---
 layout: post
 title: New business cards from Moo.com
+categories: design
 ---
 
 Along with the redesign of my website, I had some new business cards[^bizcards] printed by [Moo.com](http://www.moo.com/share/sdzxzb)[^referral]. They arrived yesterday and here’s what they look like:

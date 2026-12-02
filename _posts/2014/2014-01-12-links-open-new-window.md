@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Stop forcing links to open in a new window
+categories: design
 ---
 
 From <a href="http://www.marco.org/2014/01/10/target-blank">Marco Arment</a>:

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Adobe’s experimental apps on iOS
+categories: tech design
 ---
 
 Brad Colbow on the [odd state of Adobe’s 31 apps for iOS](https://medium.com/@bradcolbow/dear-adobe-your-ipad-apps-are-a-mess-e350c44d2ff3#.mh8lzj8qa):

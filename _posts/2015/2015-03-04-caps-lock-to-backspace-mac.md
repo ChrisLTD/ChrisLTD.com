@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Turn your caps lock key into a delete key on your Mac
+categories: tech
 ---
 
 Unless you like to yell at people all day[^chockenberry], you probably don’t use your caps lock key much. But since none of us are perfect, you do probably use your delete key[^backspace] a lot. So, why not save your right pinky some strain, and replace your caps lock with a second delete key?

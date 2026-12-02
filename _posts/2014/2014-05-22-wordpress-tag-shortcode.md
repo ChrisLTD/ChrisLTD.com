@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Wordpress shortcode for HTML tags
+categories: dev
 ---
 
 In some circumstances you may need to use HTML tags in the [Wordpress](http://wordpress.org/) content editor. The easiest way is to switch into _Text_ mode and add your custom code:

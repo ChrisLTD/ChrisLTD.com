@@ -1,6 +1,7 @@
 ---
 layout: post
 title: PHP proportional image resizing math
+categories: dev
 ---
 
 Recently I needed to enlarge and shrink images proportionally[^proportionally] in Wordpress[^wp], so I wrote a couple PHP functions to help with the math[^credit]. In both, you supply the original height and width, and then maximum or minimum dimensions. If the original height and width fit within your maximum or minimum, the functions return `null`, if not they return an array with new proportional dimensions.

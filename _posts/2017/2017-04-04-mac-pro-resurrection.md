@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Thoughts on the Mac Pro’s resurrection
+categories: tech
 ---
 
 So, [there will be a new Mac Pro](http://daringfireball.net/2017/04/the_mac_pro_lives). I'm honestly surprised. Apple has sold the latest iteration of the Mac Pro unchanged for three years, an eternity in computer component world. Making matters worse, Apple hasn’t lowered the price in all that time, even though the price of those three year old components have certainly fallen considerably.

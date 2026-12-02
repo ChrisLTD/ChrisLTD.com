@@ -1,6 +1,7 @@
 ---
 layout: post
 title: My cross browser testing setup
+categories: dev
 ---
 
 ![VirtualBox Screenshot](/blog/images/2013/08/virtualbox.png)

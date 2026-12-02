@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iPhone 6 review
+categories: tech
 ---
 
 ![iPhone 6 (left) next to iPhone 5. Photo by LWYang.](/blog/images/2014/09/iphone6-iphone5.jpg)

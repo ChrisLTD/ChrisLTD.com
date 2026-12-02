@@ -1,6 +1,7 @@
 ---
 layout: post
 title: My Favorite Podcasts, 2013 Edition
+categories: life
 ---
 
 While I’m working, I like to hear little voices in my head. So, I often put on headphones[^headphones] and fire up a podcast[^app]. These are the shows I listen to each week:

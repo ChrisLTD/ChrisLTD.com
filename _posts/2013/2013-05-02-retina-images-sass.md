@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Retina images with SASS
+categories: dev
 ads: true
 ---
 

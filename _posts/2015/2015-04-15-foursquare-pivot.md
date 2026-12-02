@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The Foursquare pivot
+categories: tech
 ---
 
 From [Matthew Cox](http://www.junkyardsam.com/blog/2015/4/15/foursquare) via [Joel Housman](https://twitter.com/joelhousman):

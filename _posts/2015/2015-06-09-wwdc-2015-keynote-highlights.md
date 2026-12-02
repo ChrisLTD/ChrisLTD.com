@@ -1,6 +1,7 @@
 ---
 layout: post
 title: WWDC 2015 keynote highlights
+categories: tech
 ---
 
 Yesterday, Apple announced a bevy of new capabilities for the OS X, iOS, and Watch OS at [WWDC](https://developer.apple.com/wwdc/). I was particularly impressed by these new features:

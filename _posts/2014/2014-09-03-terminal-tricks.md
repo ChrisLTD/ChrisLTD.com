@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Terminal tricks from Craig Hockenberry
+categories: tech
 ---
 
 If you use the Mac’s [Terminal app](http://en.wikipedia.org/wiki/Terminal_%28OS_X%29), you need to read and bookmark Craig Hockenberry’s collection of [Terminal tips and tricks](http://furbo.org/2014/09/03/the-terminal/).

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Thoughts on iOS 7
+categories: tech design
 ---
 
 On Monday, [Apple announced iOS 7](https://www.apple.com/ios/ios7/), the latest version of their mobile operating system. The most striking change is the new style of the interface. Instead of buttons that look 3D and textures that mimic real life objects, the interface is now flattened out and full of pastel colors. It looks new and fresh, which puts Apple on equal footing with the great work coming out of Microsoft and Google.

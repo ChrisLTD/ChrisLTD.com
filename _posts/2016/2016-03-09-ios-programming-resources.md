@@ -1,6 +1,7 @@
 ---
 layout: post
 title: My iOS programming resources
+categories: dev
 ---
 
 I recently launched two iOS apps, [Long Day](http://longdayapp.com) and [Second Browser](http://www.secondbrowser.com). These were my first forays into the world of native app development after years of exclusively programming for the web. Aside from the official [Apple developer documentation](https://developer.apple.com/library/ios/navigation/), I relied on a number of resources to go from idea to a working app available on the App Store.

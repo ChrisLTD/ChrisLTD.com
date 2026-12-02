@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Pushing a Rails 4.0.0.rc2 app to Heroku
+categories: dev
 ---
 
 I’m working on a new side project in Rails 4.0.0.rc2 that I wanted to host on [Heroku](https://www.heroku.com/). The [current Heroku documentation](https://devcenter.heroku.com/articles/rails3) for Rails 3 got me most of the way to a working app, but I ran into two problems:

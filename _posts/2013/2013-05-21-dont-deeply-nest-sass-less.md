@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Don’t deeply nest your SASS or LESS
+categories: dev
 ---
 
 CSS preprocessors like [SASS](http://sass-lang.com/) and [LESS](http://lesscss.org/) are fantastic tools for helping you write CSS more efficiently. However, one bad thing they enable (and often encourage) is writing deeply nested rules like this:

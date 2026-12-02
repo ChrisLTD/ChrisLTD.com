@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Digital freedom from Google and Apple
+categories: tech
 ---
 
 > “I think it’s unwise to use many proprietary, hard-to-replace services in such important roles, and I think it’s downright foolish to tie that much of your data and functionality into proprietary services run by _one company_ in _one account_ that sometimes gets disabled permanently with no warning, no recourse, and no support.” _– [Marco&nbsp;Arment](http://www.marco.org/2013/08/13/google-blindness)_

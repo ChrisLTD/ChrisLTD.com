@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Entering the age of Apple Pay
+categories: tech
 ---
 
 Today I took a bold step into the future and purchased fizzy water at Duane Reade[^walgreens] with [Apple Pay](http://www.apple.com/apple-pay/).

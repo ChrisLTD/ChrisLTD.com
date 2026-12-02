@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Detecting Windows with JavaScript and CSS
+categories: dev
 ---
 
 Recently, I wanted Microsoft Windows users to see different CSS styles from users on other platforms. [^font] My solution was to use JavaScript to add the class `windows` to the root `html` element if the user was on Windows and `not-windows` if they weren’t. With that class in place, I could write platform specific CSS.

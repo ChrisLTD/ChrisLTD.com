@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Lessn TextExpander Snippet
+categories: tech
 ---
 
 This weekend I setup chris.lt as a personal link shortening service using Shaun Inman's [Lessn](http://www.shauninman.com/archive/2009/08/17/less_n). Lessn has a web interface and a bookmarklet, but I like using [TextExpander](http://smilesoftware.com/TextExpander/) to shorten URLs from the clipboard[^teshorteners]. So I just copy the URL, type the shortcut (I set mine up as “/lessn”) and TextExpander replaces it with the shortened URL.

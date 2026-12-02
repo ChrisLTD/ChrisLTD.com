@@ -1,6 +1,7 @@
 ---
 layout: post
 title: App.net is on life support
+categories: tech
 ---
 
 Today [App.net](https://app.net), the paid[^paid] alternative to Twitter, [announced they are scaling back operations](http://blog.app.net/2014/05/06/app-net-state-of-the-union/) because of poor renewal numbers:

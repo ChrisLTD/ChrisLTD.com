@@ -1,6 +1,7 @@
 ---
 layout: post
 title: FCC votes for tough net neutrality rules
+categories: tech
 ---
 
 The [FCC](http://en.wikipedia.org/wiki/Federal_Communications_Commission) is making the [right enemies](http://publicpolicy.verizon.com/blog/entry/fccs-throwback-thursday-move-imposes-1930s-rules-on-the-internet) with [today’s move](http://www.theverge.com/2015/2/26/8114265/fcc-ruling-net-neutrality-victory-internet-title-ii):

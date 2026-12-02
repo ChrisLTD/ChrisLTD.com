@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Blogger’s frustrating mobile theme
+categories: tech design
 ---
 
 These days most of my blog reading takes place on an iPhone. But lately I’ve been hamstrung by a poorly devised navigation gesture in <a href="https://en.wikipedia.org/wiki/Blogger_(service)">Blogger’s</a> mobile theme.

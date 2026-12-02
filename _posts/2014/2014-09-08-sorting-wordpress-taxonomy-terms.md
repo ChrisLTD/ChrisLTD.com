@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Custom sorting Wordpress taxonomy terms
+categories: dev
 ---
 
 Using Wordpress’s [`get_terms`](http://codex.wordpress.org/Function_Reference/get_terms) function, you can retrieve an array of taxonomy terms[^terms] sorted by name (the default), id, count, or slug. If you need more control, you can hijack the term description field[^description] and use it for sorting.

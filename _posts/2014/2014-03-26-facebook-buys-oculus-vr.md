@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Facebook buys Oculus VR
+categories: tech
 ---
 
 ![Oculus Rift dev kit. Photo by Sergey Galyonkin.](/blog/images/2014/03/oculus-rift.jpg)

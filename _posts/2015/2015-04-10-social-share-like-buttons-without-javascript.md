@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Social Share and Like buttons without Javascript
+categories: dev
 ---
 
 **Update 2/12/2019:** Facebook has updated their sharing URL, and Google plus is no more.

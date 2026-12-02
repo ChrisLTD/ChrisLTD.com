@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Apple adding Night Shift to macOS
+categories: tech
 ---
 
 Yesterday Apple released the beta for macOS Sierra 10.12.4, [which includes Night Shift mode](http://www.macrumors.com/2017/01/24/night-shift-mode-in-macos-sierra-10-12-4/). Night Shift, if you’re not familiar with the iOS counterpart, gradually reduces the blue light of your screen after the sun goes down. Supposedly, this reduces eye strain and makes it easier to fall asleep. Anecdotally, I’d say this is true. However, I’m no scientist, so take my experience with a grain of salt.

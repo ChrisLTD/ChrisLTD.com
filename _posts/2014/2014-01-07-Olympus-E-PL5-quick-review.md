@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Olympus E-PL5 quick review
+categories: tech
 ---
 
 For my birthday, my wonderful wife bought me an [Olympus E-PL5](http://www.amazon.com/gp/product/B0096WDMGC/ref=as_li_ss_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=B0096WDMGC&linkCode=as2&tag=chrjohsblo-20) to replace my aging [Canon Digital Rebel](https://en.wikipedia.org/wiki/Digital_Rebel). While it’s a bummer abandoning all my Canon lenses and accessories, I wanted a smaller setup without sacrificing image quality.
