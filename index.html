@@ -23,7 +23,7 @@ class: home
     <h1><a href="/work">Selected work</a></h1>
 
     {% assign featured = site.data.work.apps | slice: 0, 1 | concat: site.data.work.clients | slice: 0, 4 %} {% include
-    work_grid.html items=featured %}
+    work_grid.html items=featured hide_dates=true %}
 
     <p><a href="/work" class="button button_small">See more work {% include icons/arrow-right.svg %}</a></p>
   </div>
