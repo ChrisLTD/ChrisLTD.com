@@ -1,6 +1,5 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "$comment": "DEPRECATED: the site is served by Netlify (see netlify.toml). This Vercel config is kept for reference only and is not maintained.",
   "framework": "jekyll",
   "buildCommand": "bundle exec jekyll build",
   "outputDirectory": "_site",
