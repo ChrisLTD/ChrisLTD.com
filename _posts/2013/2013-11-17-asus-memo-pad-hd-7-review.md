@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Asus Memo Pad HD 7 review
+categories: tech
 ---
 
 ![Asus Memo Pad HD 7](/blog/images/2013/11/asus-memo-pad-hd-7.jpg)

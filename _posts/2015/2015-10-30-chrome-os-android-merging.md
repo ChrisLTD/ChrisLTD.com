@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Chrome OS and Android are merging
+categories: tech
 ---
 
 I’m surprised [this](http://www.theverge.com/2015/10/29/9639950/google-combining-android-chromeos-report) hasn’t happened already:

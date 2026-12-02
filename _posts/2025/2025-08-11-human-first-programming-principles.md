@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Human-First Programming Principles
-category: dev
+categories: dev
 ---
 
 After years of writing code, reviewing pull requests, debugging tricky production issues, I've developed a few opinions on how to write maintainable software. I'm not going to claim that any of these ideas are particularly revolutionary, but I wanted a document that outlines the principles I use for my records and as a resource for those who work for and with me on projects.

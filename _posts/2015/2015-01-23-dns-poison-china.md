@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Chinese DNS poisoning
+categories: tech
 ---
 
 [Craig Hockenberry](http://furbo.org/2015/01/22/fear-china/) recently had a rough couple of days when the Great Firewall of China[^gfw] redirected massive amounts of traffic to one of his web servers[^why]:

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Getting started with Arduino
+categories: dev
 ---
 
 For years I’ve wanted to try my hand at [physical computing](http://en.wikipedia.org/wiki/Physical_computing). I spend the majority of my waking hours writing code for websites in [high-level languages](http://en.wikipedia.org/wiki/High-level_programming_language)[^php], and I thought it would be refreshing and educational to get “closer to the metal”. After prodding from my colleague [Hart Liddell](https://twitter.com/hartliddell), I ordered an [Arduino Starter Kit](http://www.amazon.com/dp/B00BT0NDB8/?tag=chrisltd-20) and started going through the example projects.

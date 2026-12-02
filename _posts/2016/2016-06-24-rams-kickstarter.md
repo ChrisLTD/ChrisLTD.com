@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Back Dieter Rams documentary on Kickstarter
+categories: design
 ---
 
 ![Example of Dieter Rams work at Braun](/blog/images/2016/06/dieter-rams-braun.jpg)

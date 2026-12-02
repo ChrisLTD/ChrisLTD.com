@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Get rid of splash screens in video games
+categories: tech design
 ---
 
 [Kas Thomas writes](http://asserttrue.blogspot.com/2012/02/splash-screens-sloth.html):

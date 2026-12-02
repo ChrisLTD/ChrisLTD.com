@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Better posture, better breathing
+categories: life
 ---
 
 I always knew that slouching or bending your neck forward was bad for the muscles of your neck and back. I have pretty good experience with this from years of working all day on a computer. But I had no idea holding your head in front of your shoulders is actually harming your ability to breathe.

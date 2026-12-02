@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Make great iced coffee
+categories: life
 ---
 
 Here’s a video from [Counter Culture](http://counterculturecoffee.com/) detailing my favorite way to make iced coffee. This iced coffee, unlike others I’ve tried, doesn’t need milk or sugar to be enjoyable[^drinkable]. Also, the method itself is not complicated nor does it require exotic equipment[^equipment]:

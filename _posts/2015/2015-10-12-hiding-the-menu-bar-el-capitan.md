@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Try hiding the menu bar in OS X El Capitan
+categories: tech
 ---
 
 Ben Brooks recently [sang the praises](https://brooksreview.net/2015/10/hiding-the-menubar/) of the menu bar hiding option new to El Capitan:

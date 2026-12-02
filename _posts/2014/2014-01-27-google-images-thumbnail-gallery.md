@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Google Images-esque thumbnail gallery jQuery plugin
+categories: dev
 ---
 
 I’ve been making an effort to package more of my front-end code into reusable JavaScript and jQuery plugins. My latest creation is the [Yo Thumbnail Gallery](https://github.com/ChrisLTD/yo_thumbnail_gallery)[^Yo]. It’s inspired by what you find in the Google Images [search results](https://www.google.com/search?tbm=isch&q=doge)[^doge].

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The 40-hour work week
+categories: life
 ---
 
 [From Dustin Moskovitz](https://medium.com/@moskov/work-hard-live-well-ead679cb506d):

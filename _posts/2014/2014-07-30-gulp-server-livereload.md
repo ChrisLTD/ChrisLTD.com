@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Gulp: Running a local server with Tiny LiveReload"
+categories: dev
 ads: true
 ---
 

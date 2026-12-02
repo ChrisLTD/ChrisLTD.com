@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Sanely handling PR reviews with a rotation
-category: dev
+categories: dev
 ---
 
 Pull request reviews. The term either fills you with something approaching joy, or, more likely, dread. In my experience, PR reviews are one of the best ways to ensure code quality, catch bugs, help engineers learn about the codebase. But they have to be handled with a bit of intentionality.

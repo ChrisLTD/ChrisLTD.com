@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Block Onswipe on your iPad or iPhone
+categories: tech
 ---
 
 If you have an iPad, you’ve probably come across [Onswipe](http://www.onswipe.com). Onswipe is a service that takes a website designed for desktop browsers and tries to present it in a more touch-friendly format[^example]. Unfortunately, Onswipe fails miserably. Aside from the laggy UI[^swipes], it crashes my iPad’s browser frequently[^frequently], effectively blocking me from accessing that website’s content. Try visiting sites like [Cult of Mac](http://cultofmac.com) or [CycleWorld](http://www.cycleworld.com/) on an iPad and see for yourself.

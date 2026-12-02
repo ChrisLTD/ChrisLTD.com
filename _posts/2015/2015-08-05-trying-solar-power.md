@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Inspired to try solar power
+categories: tech life
 ---
 
 Rob Rhinehart, creator of the [Soylent](https://www.soylent.com) meal replacement drink, recently wrote a [much](http://thenextweb.com/opinion/2015/08/04/drink-your-feelings-bros/) [ridiculed](http://gizmodo.com/rob-rhineharts-latest-attempt-to-make-you-buy-soylent-i-1721852606) post outlining his radical philosophy on food, clothes, and electricity. If you’re interested, you can [read his post here](http://robrhinehart.com/?p=1331).

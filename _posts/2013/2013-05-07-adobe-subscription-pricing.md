@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Adobe moving to subscription pricing
+categories: tech
 ---
 
 Yesterday, [Adobe announced](http://www.adobe.com/cc/letter.html) that their Creative Suite of software was no more, and it will be replaced by Creative Cloud. Creative Cloud is basically the same set of applications, but instead of buying them once, you pay $50 a month for access.

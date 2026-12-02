@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Scummy ads redirecting iOS users to the App Store
+categories: tech
 ---
 
 From [9 to 5 Mac](http://9to5mac.com/2015/03/18/safari-app-store-redirect/):

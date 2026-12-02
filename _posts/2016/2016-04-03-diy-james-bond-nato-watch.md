@@ -1,6 +1,7 @@
 ---
 layout: post
 title: DIY James Bond NATO watch
+categories: life
 ---
 
 Ever since I first saw [Goldfinger](http://amzn.to/25Dwq58), I've wanted the Rolex watch and strap combination that James Bond wears in the film [^spectre].

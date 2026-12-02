@@ -1,6 +1,7 @@
 ---
 layout: post
 title: James Bond vs. Jason Bourne
+categories: life
 ---
 
 This MetaFilter [comment by wuwei](http://www.metafilter.com/93504/You-carry-a-00-number-it-means-you-have-License-to-kill-not-GET-killed#3171708) deserves wider appreciation:

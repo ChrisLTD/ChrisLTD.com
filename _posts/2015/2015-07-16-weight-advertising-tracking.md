@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The weight of advertising and tracking
+categories: tech
 ---
 
 TJ VanToll wrote a fantastic article about [why the web is becoming a nightmare](http://developer.telerik.com/featured/the-webs-cruft-problem/) for the average user. This was his experience trying to read an article on CNN:

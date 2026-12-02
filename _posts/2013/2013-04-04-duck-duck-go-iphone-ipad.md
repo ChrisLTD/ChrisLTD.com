@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Set Duck Duck Go as your search engine on an iPhone or iPad without jailbreaking
+categories: tech
 ---
 
 **Update:** As of iOS 8 you can use Duck Duck Go without resorting to tricks. Go to the iOS Settings app, tap _Safari_, then tap _Search Engine_ and select Duck Duck Go. If you’re stuck on iOS 7 or earlier, read on.

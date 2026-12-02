@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Google Map Polymer web component
+categories: dev
 ---
 
 Google has been doing incredible work to advance the [proposed web component standard](http://www.w3.org/TR/components-intro/) with their [Polymer project](http://www.polymer-project.org). Web components let web developers define their own HTML tags, and Polymer is a framework for creating and using those components[^infoq].

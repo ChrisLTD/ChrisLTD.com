@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Apple, please bring F.lux to iOS
+categories: tech
 ---
 
 Staring into bright blue lights all night [can be bad for your sleep](https://justgetflux.com/research.html), that’s why I’ve been running [F.lux](https://justgetflux.com) on my Mac for the last couple years. F.lux is a freeware utility that slowly makes your computer screen emitted light less blue and more orange as the sun sets. I don’t have any of my own hard evidence to back up F.lux’s claims, but my Mac screen seems less harsh at night, and falling asleep has been easier since I started using it.

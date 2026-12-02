@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Stop reading the news every day
-category: life
+categories: life
 ---
 
 I recently finished a book by Rolf Dobelli titled _[Stop Reading the News](https://www.amazon.com/Stop-Reading-News-information-overload/dp/1529342686/ref=as_li_ss_tl?ie=UTF8&linkCode=ll1&tag=chrisltd-20&linkId=056efc733ff70a296530915dd46d75ff&language=en_US)_. Dobelli makes a compelling case to switch from daily news consumption to reviewing news once a week or not at all. As Dobelli argues that there’s not a lot you can do about the news literally as it happens, so why amp up your anxiety by consuming it every single day?

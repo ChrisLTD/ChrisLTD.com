@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Else on its own line
+categories: dev
 ---
 
 Until a couple weeks ago, I always put my `else` statements on the same line as the closing brace of the preceeding `if` statement. This style has always seemed cleaner and more logical to me. I’d also guess that it’s the most common way of writing an if/else[^brent].

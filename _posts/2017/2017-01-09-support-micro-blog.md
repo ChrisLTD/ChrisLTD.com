@@ -1,6 +1,7 @@
 ---
 layout: post
 title: I’m supporting Micro.blog
+categories: tech
 ---
 
 Manton Reece, a prominent [developer](http://www.riverfold.com) and [podcaster](http://www.coreint.org) in the Apple community, has a [Kickstarter project](https://www.kickstarter.com/projects/manton/indie-microblogging-owning-your-short-form-writing) up for a new venture called Micro.blog. The idea is pretty simple, it's a distributed version of Twitter. Instead of your content being stuck on Twitter's servers, you have the opportunity to own and host your own posts.

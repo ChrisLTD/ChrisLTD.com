@@ -1,6 +1,7 @@
 ---
 layout: post
 title: I guess I should try uBlock Origin
+categories: tech
 ---
 
 I’m ready to try [uBlock Origin](https://github.com/gorhill/uBlock), after reading [Les Orchard’s post](http://blog.lmorchard.com/2015/07/22/the-verge-web-sucks/) on how much tracking and advertising junk is in a simple [Verge](http://theverge.com) article:

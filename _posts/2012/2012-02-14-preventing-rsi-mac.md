@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Preventing Repetitive Strain Injury (RSI) on a Mac
+categories: tech life
 ---
 
 _I am not a medical doctor, and have no medical training. The advice in this post should not be taken as a substitute for obtaining professional medical treatment._

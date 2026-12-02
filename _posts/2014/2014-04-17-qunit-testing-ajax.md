@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Testing Ajax calls with QUnit
+categories: dev
 ---
 
 The [QUnit](http://api.qunitjs.com/asyncTest/) JavaScript testing framework has the ability to run tests on asynchronous code[^async] using `asyncTest`. In this post, I’ll walk you through running a simple test on an Ajax call.

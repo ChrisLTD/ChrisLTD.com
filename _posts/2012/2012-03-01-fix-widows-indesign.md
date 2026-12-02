@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Quickly fix widows in InDesign
+categories: design
 ---
 
 You can find and fix all the widows in your Adobe InDesign documents just by using InDesign’s Find/Change. Switch to GREP mode and use this [regular expression](https://en.wikipedia.org/wiki/Regular_expression) in the _Find what_ field:

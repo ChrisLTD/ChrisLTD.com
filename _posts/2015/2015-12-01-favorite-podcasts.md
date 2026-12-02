@@ -1,6 +1,7 @@
 ---
 layout: post
 title: My Favorite Podcasts, 2015 Edition
+categories: life
 ---
 
 These are the podcasts I’m thankful for in 2015:

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Facebook Likes could be used against you
+categories: tech
 ---
 
 From the [New York Times](http://op-talk.blogs.nytimes.com/2015/01/20/how-your-facebook-likes-could-cost-you-a-job/):

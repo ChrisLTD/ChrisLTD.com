@@ -1,6 +1,7 @@
 ---
 layout: post
 title: My Favorite Podcasts, 2016 Edition
+categories: life
 ---
 
 My favorite podcasts of 2016, in no particular order:

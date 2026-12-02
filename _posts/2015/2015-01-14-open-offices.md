@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Open office layouts
+categories: life
 ---
 
 [Michael Lopp confirms my suspicion](http://randsinrepose.com/archives/your-best-work/) that open offices are about price per square foot rather than productivity:

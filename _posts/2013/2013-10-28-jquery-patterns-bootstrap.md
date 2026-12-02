@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Stealing jQuery patterns from Bootstrap
+categories: dev
 ---
 
 Before using [Bootstrap](http://getbootstrap.com) I used to bind all of my jQuery event handlers to classes or ID’s like this:

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Apple including Duck Duck Go in iOS 8 and OS X Yosemite
+categories: tech
 ---
 
 From the [Duck Duck Go blog](https://duck.co/blog/safari):

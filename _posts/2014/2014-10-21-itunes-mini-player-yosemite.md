@@ -1,6 +1,7 @@
 ---
 layout: post
 title: iTunes Mini Player in OS X Yosemite
+categories: tech
 ---
 
 I upgraded to [OS X Yosemite](http://en.wikipedia.org/wiki/OS_X_Yosemite) over the weekend, and despite some pitfalls[^pitfalls], the experience has been pleasant. The new flatter design makes OS X seem fresh again without feeling drastically different. However, a small change in iTunes has been really bugging me. Specifically how you enter and leave the Mini Player.

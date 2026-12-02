@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Using AngularJS with Rails 4
+categories: dev
 ads: true
 ---
 

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: PC Does What!
+categories: tech
 ---
 
 Is it possible the [‘PC Does What!’](http://www.pcdoeswhat.com) ad campaign is designed to make PC customers feel embarrassed enough to switch to Macs?

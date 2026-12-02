@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Beware of outside Javascript
+categories: dev
 ---
 
 Be choosy about what third-party Javascript you include on your site, because each is a potential security risk. The wrong script might even turn your visitors into [unwilling attack bots](http://www.netresec.com/?page=Blog&month=2015-03&post=China%27s-Man-on-the-Side-Attack-on-GitHub):

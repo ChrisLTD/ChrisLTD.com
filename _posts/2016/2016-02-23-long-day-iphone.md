@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Introducing Long Day for iPhone
+categories: dev
 ---
 
 [![Long Day App Icon](/blog/images/2016/02/long-day-icon.png)](https://itunes.apple.com/us/app/long-day-day-planner/id1062689795?ls=1&mt=8&at=11l5Li)

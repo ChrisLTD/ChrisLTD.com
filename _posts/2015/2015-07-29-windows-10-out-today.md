@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Windows 10 is out today
+categories: tech
 ---
 
 If you’re a user of a legit copy of Microsoft Windows 7 or 8, the [upgrade is free](http://blogs.windows.com/bloggingwindows/2015/07/28/windows-10-free-upgrade-available-in-190-countries-today/). Although, I’d suggest waiting at least a month for the initial bugs and software incompatibilities to get worked out [^mac].

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: What is a Swift optional
+categories: dev
 ---
 
 By default all [Swift](http://developer.apple.com/swift/) variables must contain a value of the specified type[^init], and can’t be [nil](http://nshipster.com/nil/).
