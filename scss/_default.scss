@@ -307,7 +307,6 @@ blockquote {
   @extend .two_col_text;
   @extend .more_spacing;
   @extend .hide_bullets;
-  margin-bottom: 3em;
 }
 
 .sidebar {
@@ -520,14 +519,14 @@ iframe[src*="vimeo"] {
   .icon_list--tool-tailwind {
     background: #00a6f4;
   }
-  .icon_list--tool-git {
-    background: #e95235 url(/img/icon_git.gif);
+  .icon_list--tool-playwright {
+    background: #2ead33;
+  }
+  .icon_list--tool-go {
+    background: #007d9c;
   }
   .icon_list--tool-rails {
     background: #5c0102 url(/img/icon_rails.jpg);
-  }
-  .icon_list--tool-wordpress {
-    background: #464646 url(/img/icon_wordpress.gif);
   }
   .icon_list--tool-figma {
     background: #a990c8 url(/img/icon_figma.gif);
@@ -859,11 +858,15 @@ iframe[src*="vimeo"] {
 
 .work_grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1fr;
   gap: $gutter;
   @include vertical_list;
 
   @include respond-to("tablet") {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include respond-to("tablet-large") {
     grid-template-columns: repeat(3, 1fr);
   }
 
@@ -877,9 +880,7 @@ iframe[src*="vimeo"] {
   }
 }
 
-// The homepage grid sits in a two-thirds column.
 .home .work_grid {
-  grid-template-columns: repeat(2, 1fr);
   margin-bottom: $gutter;
 }
 
