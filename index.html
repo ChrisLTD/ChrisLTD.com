@@ -27,8 +27,9 @@ class: home
       <a href="https://www.measuredhq.com/">Measured Financial</a>.
     </p>
 
-    {% assign featured = site.data.work.apps | slice: 0, 1 | concat: site.data.work.clients | slice: 0, 4 %} {% include
-    work_grid.html items=featured hide_dates=true %}
+    {% assign all_work = site.data.work.apps | concat: site.data.work.clients %} {% assign featured = "" | split: "" %}
+    {% for title in site.data.work.featured %} {% assign match = all_work | where: "title", title %} {% assign featured
+    = featured | concat: match %} {% endfor %} {% include work_grid.html items=featured hide_dates=true %}
 
     <p><a href="/work" class="button button_small">See more work {% include icons/arrow-right.svg %}</a></p>
   </div>
@@ -40,7 +41,7 @@ class: home
     {% comment %} Yearly media diet posts are off-topic here; they stay on /blog and in the feed. {% endcomment %}
     <ul class="link_list">
       {% assign shown = 0 %} {% for post in site.posts %} {% unless post.categories contains "media-diet" %} {% if shown
-      < 3 %} {% assign shown = shown | plus: 1 %}
+      < 4 %} {% assign shown = shown | plus: 1 %}
       <li>
         <a href="{{ post.url }}">
           <h3>

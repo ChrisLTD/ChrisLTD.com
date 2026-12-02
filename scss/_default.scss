@@ -882,6 +882,11 @@ iframe[src*="vimeo"] {
 
 .home .work_grid {
   margin-bottom: $gutter;
+
+  // The homepage column is narrower than /work, so stop at two across.
+  @include respond-to("tablet-large") {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 .work_grid__title {

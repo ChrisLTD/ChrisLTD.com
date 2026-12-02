@@ -4,6 +4,14 @@
 # Leave it empty until you know it; the line is simply not rendered.
 # `url` is optional and only used for things that are still mine to link to.
 
+# Titles shown in the homepage grid, in this order. Each must match a
+# `title` under `apps` or `clients`.
+featured:
+  - Parker
+  - Justworks
+  - Long Day
+  - Integral
+
 apps:
   - title: Long Day
     image: /img/work/long-day.jpg
@@ -21,6 +29,12 @@ apps:
     url: https://secondbrowser.com
 
 clients:
+  - title: Parker
+    image: /img/work/parker.jpg
+    alt: Parker analytics dashboard showing profit and loss, cash and credit panels
+    date: "2022–2025"
+    type: Web app
+    role: Lead frontend engineer
   - title: Justworks
     image: /img/work/justworks.jpg
     alt: Screenshot of Justworks
