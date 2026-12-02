@@ -95,7 +95,7 @@ Baselines are gitignored. Generate them locally against whatever "before" state 
 
 ## Deployment
 
-Deployed on [Netlify](https://www.netlify.com/) from `master`. `netlify.toml` handles build config; `_headers` sets security headers. `vercel.json` and `.do/app.yaml` are parallel stubs for Vercel and DigitalOcean App Platform, only Netlify is live. `deploy_example.sh` and `.htaccess` linger from the earlier Apache/DigitalOcean Droplet era.
+Deployed on [Netlify](https://www.netlify.com/) from `master`. `netlify.toml` handles build config; `_headers` sets security headers. `.do/app.yaml` is a parallel stub for DigitalOcean App Platform; `vercel.json` is deprecated and kept for reference only. Only Netlify is live. `deploy_example.sh` and `.htaccess` linger from the earlier Apache/DigitalOcean Droplet era.
 
 ## Cache busting
 
