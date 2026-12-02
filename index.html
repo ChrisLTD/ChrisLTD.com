@@ -22,7 +22,10 @@ class: home
   <div class="col-2-3">
     <h1><a href="/work">Selected work</a></h1>
 
-    <p>Currently a founding engineer at <a href="https://www.measuredhq.com/">Measured Financial</a>.</p>
+    <p>
+      Currently founding engineer and frontend lead at
+      <a href="https://www.measuredhq.com/">Measured Financial</a>.
+    </p>
 
     {% assign featured = site.data.work.apps | slice: 0, 1 | concat: site.data.work.clients | slice: 0, 4 %} {% include
     work_grid.html items=featured hide_dates=true %}
