@@ -1,0 +1,11 @@
+# Netlify / Cloudflare Pages redirects. Mirrors the Redirect rules in
+# .htaccess (Apache) and the "redirects" block in vercel.json; keep the
+# three in sync.
+/blog/feed    /blog/feed.xml   301
+/blog/feed/   /blog/feed.xml   301
+/portfolio       /work         301
+/portfolio/      /work         301
+/portfolio.html  /work         301
+/projects        /work         301
+/projects/       /work         301
+/projects.html   /work         301

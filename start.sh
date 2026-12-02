@@ -1,2 +1,2 @@
 #!/usr/bin/env bash
-bundle exec jekyll serve --drafts --port=8080 --livereload
+bundle exec jekyll serve --drafts --unpublished --port=8080 --livereload

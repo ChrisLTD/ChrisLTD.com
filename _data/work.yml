@@ -1,0 +1,77 @@
+# Entries for /work (work.html) and the homepage grid.
+#
+# `date` is free text shown under the title ("2016", "2017–2021", …).
+# Leave it empty until you know it; the line is simply not rendered.
+# `url` is optional and only used for things that are still mine to link to.
+
+apps:
+  - title: Long Day
+    image: /img/work/long-day.jpg
+    alt: Long Day on an iPhone, showing a Wednesday planned in half-hour blocks
+    date: "2016"
+    type: iPhone app
+    role: Designer and Swift developer
+    url: https://longdayapp.com
+  - title: Second Browser
+    image: /img/work/second-browser.jpg
+    alt: Second Browser app screenshot
+    date: "2016"
+    type: iPad app
+    role: Designer and Swift developer
+    url: https://secondbrowser.com
+
+clients:
+  - title: Justworks
+    image: /img/work/justworks.jpg
+    alt: Screenshot of Justworks
+    date: "2015–2021"
+    type: Website
+    role: Ruby on Rails and React developer
+  - title: Integral
+    image: /img/work/integral.jpg
+    alt: Screenshot of Integral
+    date: "2020"
+    type: Website
+    role: WordPress developer and information architect
+  - title: sbe.com
+    image: /img/work/sbe.jpg
+    alt: Screenshot of sbe.com
+    date: "2014"
+    type: Website
+    role: Developer of responsive HTML/CSS templates, JavaScript modules and WordPress backend functionality
+  - title: UNC Marine Sciences
+    image: /img/work/marine-sciences.jpg
+    alt: Screenshot of the UNC Marine Sciences site
+    date: "2012"
+    type: Website
+    role: Designer, developer of HTML/CSS templates, and information architect
+  - title: FYI Carolina
+    image: /img/work/fyi-carolina-email.jpg
+    alt: Screenshot of the FYI Carolina email template
+    date: "2010"
+    type: Email
+    role: Designer and developer of HTML email template
+
+# Old repos, kept as a plain list. `url` optional.
+open_source:
+  - title: Yo Thumbnail Gallery
+    url: https://github.com/ChrisLTD/yo_thumbnail_gallery
+    description: jQuery plugin for a Google Images-style thumbnail grid
+  - title: Yo Fading Slideshow
+    url: https://github.com/ChrisLTD/yo_fading_slideshow
+    description: jQuery slideshow that swaps CSS background images on two elements
+  - title: Yo Simple Filter
+    url: https://github.com/ChrisLTD/yo_simple_filter
+    description: jQuery plugin for single-category filtering
+  - title: Yo Faux Pagination
+    url: https://github.com/ChrisLTD/yo_faux_pagination
+    description: jQuery plugin that pages through a set of elements
+  - title: Yo Status Tools
+    url: https://github.com/ChrisLTD/yo_status_tools
+    description: ExpressionEngine plugin for changing and reading entry statuses
+  - title: Yo Portal
+    url: https://github.com/ChrisLTD/yo_portal
+    description: PHP start page showing RSS feeds, weather and stock quotes
+  - title: TextExpander Snippets
+    url: https://github.com/ChrisLTD/textexpander_snippets
+    description: Custom snippets for TextExpander

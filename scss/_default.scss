@@ -231,13 +231,6 @@ blockquote {
       border-left: $border-style;
     }
   }
-
-  .footer_nav {
-    a {
-      text-decoration: none;
-      border-bottom: $border-style;
-    }
-  }
 }
 
 .hr {
@@ -282,17 +275,35 @@ blockquote {
   }
 }
 
-.portfolio {
-  article {
-    border-top: 3px solid rgba($orange, 0.2);
+.work_section {
+  border-top: 3px solid rgba($orange, 0.2);
+}
 
-    img {
-      @include img_border;
-    }
+.work_grid {
+  img {
+    @include img_border;
   }
 }
 
-.portfolio__clients-list ul {
+.work_grid__title {
+  font-size: 100%;
+
+  a {
+    text-decoration: underline;
+  }
+}
+
+.work_grid__date {
+  font-size: 75%;
+  color: $light_gray;
+  letter-spacing: 1px;
+}
+
+.work_grid__meta {
+  font-size: 80%;
+}
+
+.work__clients-list ul {
   @extend .two_col_text;
   @extend .more_spacing;
   @extend .hide_bullets;
@@ -315,29 +326,6 @@ blockquote {
   @include respond-to("tablet") {
     font-size: 21px;
   }
-}
-
-.featured-work {
-  img {
-    @include img_border;
-  }
-
-  .slide > a {
-    color: $bodycolor;
-    text-decoration: none;
-
-    &:hover .featured-work__slide__title {
-      color: $orange;
-    }
-  }
-
-  .slide + .slide {
-    margin-top: $gutter * 2;
-  }
-}
-
-.featured-work__slide__description {
-  padding-right: 120px;
 }
 
 .link_list {
@@ -467,8 +455,7 @@ blockquote {
   }
 }
 
-.title,
-.featured-work__slide__title {
+.title {
   font-weight: bold;
 }
 
@@ -501,6 +488,13 @@ iframe[src*="vimeo"] {
     background-color: #fff;
     color: $orange;
     stroke-width: 3.4; // keep a ~2px visual stroke when the 24px grid renders at 14px
+  }
+
+  // Glyphs built from closed shapes (LinkedIn) clog at that stroke weight,
+  // so draw them filled instead.
+  &--solid {
+    fill: currentColor;
+    stroke-width: 0;
   }
 
   &--contact {
@@ -616,19 +610,6 @@ iframe[src*="vimeo"] {
  */
 }
 
-form.wufoo {
-  label {
-    display: block;
-  }
-
-  [type="text"],
-  [type="email"],
-  textarea {
-    width: 100%;
-    margin-bottom: 0.75em;
-  }
-}
-
 /* MODULES
 ================= */
 
@@ -713,27 +694,6 @@ form.wufoo {
   }
 }
 
-.footer_nav {
-  ul {
-    @include vertical_list;
-  }
-
-  ul li {
-    width: 48%;
-    float: left;
-    margin-right: 4%;
-  }
-
-  ul li:nth-child(even) {
-    margin-right: 0;
-  }
-
-  a {
-    display: block;
-    padding: 5px 0;
-  }
-}
-
 .intro {
   p {
     padding-left: $gutter;
@@ -745,22 +705,9 @@ form.wufoo {
   }
 }
 
-.featured-work {
-  width: 100%;
-
-  .slide {
-    width: 100%;
-  }
-
-  img {
-    width: 100%;
-    height: auto;
-  }
-}
-
 .link_list {
-  @include vertical_list;
   padding-left: 0 !important;
+  @include vertical_list;
 }
 
 .icon_list {
@@ -871,7 +818,9 @@ form.wufoo {
       display: block;
       position: absolute;
       top: 57px;
-      left: 161px;
+      left: 0;
+      width: 330px; // logo width; centers the tagline under the logo
+      text-align: center;
     }
 
     .main_nav {
@@ -903,18 +852,50 @@ form.wufoo {
   margin: 2em auto;
 }
 
-.portfolio {
-  .filters {
-    margin-bottom: 1.5em;
+.work_section {
+  padding-top: 0.5em;
+  margin-bottom: 1.5em;
+}
 
-    @include respond-to("tablet") {
-      margin-top: -50px;
-      float: right;
-    }
+.work_grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $gutter;
+  @include vertical_list;
+
+  @include respond-to("tablet") {
+    grid-template-columns: repeat(3, 1fr);
   }
 
-  article {
-    padding-top: 1.5em;
+  img {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: top;
+  }
+}
+
+// The homepage grid sits in a two-thirds column.
+.home .work_grid {
+  grid-template-columns: repeat(2, 1fr);
+  margin-bottom: $gutter;
+}
+
+.work_grid__title {
+  margin: 0.6em 0 0;
+}
+
+.work_grid__meta {
+  margin: 0.25em 0 0;
+}
+
+.work_list {
+  padding-left: 1.2em;
+
+  li {
+    margin-bottom: 0.4em;
   }
 }
 
@@ -945,15 +926,6 @@ form.wufoo {
 
     @include respond-to("tablet") {
       text-align: left;
-    }
-  }
-
-  .footer_nav {
-    @include clearfix;
-    margin-bottom: 20px;
-
-    @include respond-to("tablet") {
-      display: none;
     }
   }
 }

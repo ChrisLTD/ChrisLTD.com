@@ -10,7 +10,7 @@ class: home
     Hello! My name is Chris Johnson and I'm a frontend engineer with a passion for building user experiences through the
     intersection of web technology and design. I’ve led high-performing teams in delivering scalable, user-centric
     applications. I mentor engineers to think beyond code, considering the broader user experience while maintaining
-    high standards for performance and accessibility. If you’d like to work together,
+    high standards for performance and accessibility. If you’d like to say hello,
     <a href="/about">please get in touch</a>.
   </p>
 
@@ -20,43 +20,17 @@ class: home
 
 <div class="grid">
   <div class="col-2-3">
-    <h1><a href="/portfolio">Featured work</a></h1>
+    <h1><a href="/work">Selected work</a></h1>
 
-    <div class="featured-work">
-      <div class="slide featured-work__slide">
-        <img src="portfolio/sbe.jpg" alt="Screenshot of sbe.com" />
-        <span class="featured-work__slide__title">sbe.com</span><br />
-        <div class="featured-work__slide__description">
-          Type: Website | Role: Developer of responsive HTML/CSS templates, JavaScript modules and WordPress back-end
-          functionality
-        </div>
-      </div>
+    <p>
+      Currently founding engineer and frontend lead at
+      <a href="https://www.measuredhq.com/">Measured Financial</a>.
+    </p>
 
-      <div class="slide featured-work__slide">
-        <img src="portfolio/novella.jpg" alt="Screenshot of Novella Clinical" />
-        <span class="featured-work__slide__title">Novella Clinical</span><br />
-        <div class="featured-work__slide__description">
-          Type: Website | Role: Developer of responsive WordPress theme and JavaScript interactions
-        </div>
-      </div>
+    {% assign featured = site.data.work.apps | slice: 0, 1 | concat: site.data.work.clients | slice: 0, 4 %} {% include
+    work_grid.html items=featured hide_dates=true %}
 
-      <div class="slide featured-work__slide">
-        <img src="portfolio/justworks.jpg" alt="Screenshot of Justworks" />
-        <span class="featured-work__slide__title">Justworks</span><br />
-        <div class="featured-work__slide__description">Type: Website | Role: Rails and React developer</div>
-      </div>
-
-      <div class="slide featured-work__slide">
-        <img src="portfolio/integral.jpg" alt="Screenshot of Integral" />
-        <span class="featured-work__slide__title">Integral</span><br />
-        <div class="featured-work__slide__description">
-          Type: Website | Role: WordPress developer, and information architect
-        </div>
-      </div>
-    </div>
-    <!--/.featured-work-->
-
-    <p><a href="/portfolio" class="button button_small">See more work {% include icons/arrow-right.svg %}</a></p>
+    <p><a href="/work" class="button button_small">See more work {% include icons/arrow-right.svg %}</a></p>
   </div>
   <!--/.content-->
 

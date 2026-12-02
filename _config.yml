@@ -1,6 +1,6 @@
 # Documentation: https://github.com/mojombo/jekyll/wiki/configuration
 
-url: https://chrisltd.com
+url: https://www.chrisltd.com # Netlify primary domain; the apex 301s here
 permalink: /blog/:year/:month/:title/
 
 source: .
@@ -8,8 +8,25 @@ destination: ./_site
 plugins_dir: ./_plugins
 
 future: false # publish posts dated into the future
-exclude: [resources, deploy.sh, deploy_example.sh, localtest.sh, Gemfile.lock, Gemfile, readme.md]
-include: [_headers] # Cloudflare Pages security headers; copied verbatim to _site/
+# Anything that is not part of the published site.
+exclude:
+  - resources
+  - deploy.sh
+  - deploy_example.sh
+  - localtest.sh
+  - start.sh
+  - Gemfile
+  - Gemfile.lock
+  - readme.md
+  - TODO.md
+  - package.json
+  - package-lock.json
+  - netlify.toml
+  - vercel.json
+  - tests
+  - fonts/LibreFranklin-LICENSE.txt
+# Netlify / Cloudflare Pages config; copied verbatim to _site/
+include: [_headers, _redirects]
 
 markdown: kramdown
 highlighter: rouge
@@ -22,6 +39,7 @@ sass:
 # Plugins
 plugins:
   - jekyll-archives
+  - jekyll-sitemap
 
 # Jekyll Archives
 jekyll-archives:
@@ -33,11 +51,15 @@ jekyll-archives:
     category: /blog/category/:name/
 
 # Custom
-title: Chris Johnson - Frontend Engineer in NYC
-description: Chris Johnson is a Frontend Engineer in NYC. This is his portfolio and blog.
-tagline: Engineer in NYC
+title: Chris Johnson - Lead Frontend Engineer in NYC
+description: Chris Johnson is a Lead Frontend Engineer in NYC. This is his work and blog.
+og_image: /img/og.png # default share image; override per page with `image:`
+tagline: Lead Frontend Engineer in NYC
 author: Chris Johnson
 feed_url: /blog/feed.xml
+# Feed <guid>s were minted on the apex domain. They are identifiers, not
+# links, so they stay put: changing them re-delivers every post to subscribers.
+feed_guid_base: https://chrisltd.com
 feed_title: Chris Johnson's Blog
 # Cache-busting is automatic: _plugins/assets_hash.rb sets `site.assets_hash`
 # from the SHA-1 of the SCSS source tree at build time.

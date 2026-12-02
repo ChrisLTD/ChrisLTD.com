@@ -12,7 +12,7 @@ npm install
 
 # 1. Establish a baseline from the current site. Do this on a clean branch
 #    (usually master) BEFORE the changes you want to inspect.
-bundle exec jekyll serve --port=8080 &
+bundle exec jekyll serve --unpublished --port=8080 &
 npm run visual:baseline
 
 # 2. Apply your changes, rebuild, then diff:
@@ -23,7 +23,7 @@ open tests/visual/report.html
 ## What gets snapshotted
 
 `pages.json` lists the URLs + viewports. Current set covers homepage,
-portfolio, projects, about, resume, blog index/archive/category/post-with-
+work, about, resume, blog index/archive/category/post-with-
 footnotes/post-with-iframe, styles guide, and 404, at mobile (375),
 tablet (768), and desktop (1280) viewports.
 

@@ -1,0 +1,27 @@
+/* FONTS
+================= */
+
+// Libre Franklin (SIL Open Font License), variable weight, self-hosted.
+//
+// Only the basic Latin subset is shipped, which covers English plus common
+// Western European accents (é, ñ, ü). Characters outside it, such as ł or ő,
+// fall back to the next font in $sans. To support them, add the "latin-ext"
+// files from the @fontsource-variable/libre-franklin npm package with two
+// more @font-face rules, and give every rule the unicode-range from that
+// package's CSS so each file is only downloaded when needed.
+
+@font-face {
+  font-family: "Libre Franklin";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/libre-franklin-latin-wght-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Libre Franklin";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/libre-franklin-latin-wght-italic.woff2") format("woff2");
+}
