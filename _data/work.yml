@@ -7,7 +7,7 @@
 apps:
   - title: Long Day
     image: /img/work/long-day.jpg
-    alt: Long Day app screenshot
+    alt: Long Day on an iPhone, showing a Wednesday planned in half-hour blocks
     date: "2016"
     type: iPhone app
     role: Designer and Swift developer
