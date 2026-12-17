@@ -27,6 +27,10 @@
     { "name": "post-2021-my-2020-media-diet", "path": "/blog/2021/01/my-2020-media-diet/" },
     { "name": "post-2023-my-2022-media-diet", "path": "/blog/2023/01/my-2022-media-diet/" },
     {
+      "name": "post-2026-a-good-year-for-tinkering-with-ai",
+      "path": "/blog/2026/12/a-good-year-for-tinkering-with-ai/"
+    },
+    {
       "name": "post-2023-disabling-intercom-during-playwright-tests",
       "path": "/blog/2023/11/disabling-intercom-during-playwright-tests/"
     }

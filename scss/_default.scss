@@ -71,6 +71,29 @@ h6 {
   }
 }
 
+// Linked headings inside blog post bodies get an underline
+.post_content {
+  h1 a,
+  h2 a,
+  h3 a,
+  h4 a,
+  h5 a,
+  h6 a {
+    text-decoration: underline;
+    text-decoration-color: var(--color-heading-link-rule);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.15em;
+    transition:
+      color 200ms ease-out,
+      text-decoration-color 200ms ease-out;
+
+    &:hover,
+    &:focus-visible {
+      text-decoration-color: var(--color-accent);
+    }
+  }
+}
+
 h1 {
   margin: 0.5em 0;
 }
