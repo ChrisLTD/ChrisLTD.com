@@ -35,6 +35,20 @@ a {
   color: var(--color-accent);
 }
 
+// normalize.scss leaves `a:focus { outline: thin dotted }` and removes it again
+// on :hover; a focus-visible ring gives keyboard users a clear target without
+// showing a box on mouse clicks.
+:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+// The nav sits on the orange brand bar, where the accent orange is invisible.
+.main_nav :focus-visible {
+  outline-color: var(--color-brand-ink);
+}
+
 h1,
 h2,
 h3,
@@ -205,7 +219,7 @@ blockquote {
   }
 }
 
-[role="main"] {
+main {
   background: var(--color-surface);
 }
 
@@ -319,8 +333,14 @@ blockquote {
 }
 
 .intro {
-  font-size: 19px;
+  // Small screens get a tighter intro so the work grid is reachable without a
+  // full screen of scrolling first.
+  font-size: 16px;
   background: var(--color-intro-bg);
+
+  @include respond-to("phablet") {
+    font-size: 17px;
+  }
 
   @include respond-to("tablet") {
     font-size: 21px;
@@ -655,8 +675,8 @@ iframe[src*="vimeo"] {
       margin-right: 2px;
 
       @include respond-to("phablet") {
-        margin-left: 12px;
-        margin-right: 12px;
+        margin-left: 6px;
+        margin-right: 6px;
       }
 
       @include respond-to("tablet") {
@@ -760,7 +780,7 @@ iframe[src*="vimeo"] {
 ================= */
 
 #header,
-[role="main"],
+main,
 #footer {
   text-align: center;
   padding: 0 10px;
@@ -831,12 +851,12 @@ iframe[src*="vimeo"] {
   }
 }
 
-[role="main"] {
+main {
   padding-top: 15px;
   padding-bottom: 5px;
 }
 
-.blog [role="main"] .container {
+.blog main .container {
   max-width: 700px;
 }
 

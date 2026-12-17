@@ -13,14 +13,14 @@
   --color-brand-ink: #fff;
   --color-brand-rule: rgba(255, 255, 255, 0.3);
   --color-nav-active-bg: #{$offwhite};
-  --color-nav-active-text: #{$orange};
+  --color-nav-active-text: #{darken($orange, 4%)}; // matches --color-accent, 4.7:1 on the surface
 
   // Page surface and ink
   --color-surface: #{$offwhite};
   --color-surface-alt: #fff;
   --color-text: #{$bodycolor};
-  --color-text-muted: #{$light_gray};
-  --color-accent: #{$orange};
+  --color-text-muted: #6b7276; // 4.6:1 on the offwhite surface
+  --color-accent: #{darken($orange, 4%)}; // 4.7:1 on the surface
   --color-alert: red;
 
   // Rules, borders, overlays
