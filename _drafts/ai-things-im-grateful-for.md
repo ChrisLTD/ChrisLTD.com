@@ -34,6 +34,10 @@ As a front-end engineer, I need to see new functionality working as it's being b
 
 Generating code is only one part of building software. Verifying that it does what you intended is the part I find more interesting.
 
+## Chezmoi
+
+A dotfile manager isn't an AI tool, but it's how I keep my agent skills in sync across machines and harnesses. I write a skill once, and it's there wherever I'm working and whichever agent I'm using. [^dotfiles]
+
 ## DeepSeek Flash
 
 An incredibly quick and cheap way to play around with personal projects.
@@ -49,3 +53,5 @@ Those things still matter. But it's nice to build something without any of them 
 Some of these projects will never see the light of day. Some will get used once and thrown away. A few might turn into something useful.
 
 AI has made building software cheaper, but what I notice more is how much easier it is to start. The thing I'm most grateful for this year is that being a hobbyist programmer is fun again.
+
+[^dotfiles]: My [dotfiles](https://github.com/ChrisLTD/dotfiles/) are public if you want to see how it's set up.
