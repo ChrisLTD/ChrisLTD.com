@@ -34,6 +34,18 @@ As a front-end engineer, I need to see new functionality working as it's being b
 
 Generating code is only one part of building software. Verifying that it does what you intended is the part I find more interesting.
 
+## A second opinion from another model
+
+I have Claude Code and Codex review each other's work, and sometimes Copilot joins in. Each model reviews the change on its own, then gets sent the findings it missed and is asked to verify or refute them. A finding that survives that is a lot easier to trust than one model's opinion.
+
+A second review used to mean waiting on another person. Now it's cheap enough that I can run one before a teammate ever sees the PR.
+
+## git-spice and worktrunk
+
+Two more tools that aren't AI. git-spice manages stacks of dependent branches, and worktrunk manages git worktrees.
+
+Agents can write a lot of code quickly, which makes it easy to end up with a PR nobody wants to review. Stacking lets me break that work into a series of small PRs, one reviewable change per branch. Worktrees give each task its own checkout, so an agent can keep working on one branch while I'm in another.
+
 ## Chezmoi
 
 A dotfile manager isn't an AI tool, but it's how I keep my agent skills in sync across machines and harnesses. I write a skill once, and it's there wherever I'm working and whichever agent I'm using. [^dotfiles]
