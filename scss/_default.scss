@@ -35,6 +35,10 @@ a {
   color: var(--color-accent);
 }
 
+a[data-email-domain]::before {
+  content: attr(data-email-user) "@" attr(data-email-domain);
+}
+
 // Override normalize.scss, which removes the focus outline on hover.
 :focus-visible,
 a:focus-visible {

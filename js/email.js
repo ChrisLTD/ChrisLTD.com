@@ -1,5 +1,5 @@
 // Delay mailto assembly to keep addresses out of static HTML and loaded DOM links.
-// The resume exposes the address as text on load so it can be printed.
+// Keep the resume address printable without adding it to DOM text.
 
 // Local previews use the canonical host for the email domain.
 function emailDomain() {
@@ -22,8 +22,12 @@ document.querySelectorAll("a[data-email-user]").forEach((link) => {
   if (!domain) return;
 
   const address = `${link.dataset.emailUser}@${domain}`;
-  const show = link.dataset.emailShow === "true";
-  link.textContent = show ? address : link.dataset.emailLabel;
+  if (link.dataset.emailShow === "true") {
+    link.dataset.emailDomain = domain;
+    link.textContent = "";
+  } else {
+    link.textContent = link.dataset.emailLabel;
+  }
   link.closest(".email_link").hidden = false;
 
   const assemble = () => {
