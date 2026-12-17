@@ -35,6 +35,23 @@ a {
   color: var(--color-accent);
 }
 
+a[data-email-domain]::before {
+  content: attr(data-email-user) "@" attr(data-email-domain);
+}
+
+// Override normalize.scss, which removes the focus outline on hover.
+:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+// The accent outline disappears against the orange header and footer.
+#header :focus-visible,
+#footer :focus-visible {
+  outline-color: var(--color-brand-ink);
+}
+
 h1,
 h2,
 h3,
@@ -205,7 +222,7 @@ blockquote {
   }
 }
 
-[role="main"] {
+main {
   background: var(--color-surface);
 }
 
@@ -319,8 +336,13 @@ blockquote {
 }
 
 .intro {
-  font-size: 19px;
+  // Keep the work grid within reach on small screens.
+  font-size: 16px;
   background: var(--color-intro-bg);
+
+  @include respond-to("phablet") {
+    font-size: 17px;
+  }
 
   @include respond-to("tablet") {
     font-size: 21px;
@@ -480,7 +502,6 @@ iframe[src*="vimeo"] {
   }
 
   &--social {
-    // Footer badge: white disc with orange Lucide glyph
     box-sizing: content-box;
     width: 14px;
     height: 14px;
@@ -655,8 +676,8 @@ iframe[src*="vimeo"] {
       margin-right: 2px;
 
       @include respond-to("phablet") {
-        margin-left: 12px;
-        margin-right: 12px;
+        margin-left: 6px;
+        margin-right: 6px;
       }
 
       @include respond-to("tablet") {
@@ -760,7 +781,7 @@ iframe[src*="vimeo"] {
 ================= */
 
 #header,
-[role="main"],
+main,
 #footer {
   text-align: center;
   padding: 0 10px;
@@ -831,12 +852,12 @@ iframe[src*="vimeo"] {
   }
 }
 
-[role="main"] {
+main {
   padding-top: 15px;
   padding-bottom: 5px;
 }
 
-.blog [role="main"] .container {
+.blog main .container {
   max-width: 700px;
 }
 

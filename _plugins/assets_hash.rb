@@ -1,7 +1,4 @@
-# Compute a stable per-build hash of the SCSS and JS source trees and expose
-# it to Liquid as `site.assets_hash`. Templates append it as a query string
-# (`?h={{ site.assets_hash }}`) so browsers refetch styles.css and js/email.js
-# only when they actually change, without any manual version bumping.
+# Content hashes let browsers cache assets for a year without manual version bumps.
 #
 # Runs at priority :highest so the value is available to every layout /
 # include that renders after it.

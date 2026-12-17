@@ -1,17 +1,7 @@
-// Assembles the contact address at runtime so that no complete email address
-// appears in the HTML source for scrapers to harvest.
-//
-// Markup carries only the local part, inside a hidden wrapper:
-//   <span class="email_link" hidden>
-//     <a href="#" data-email-user="chris" data-email-label="Email">Email</a>
-//   </span>
-//
-// Without JS the wrapper stays hidden, so nothing else on the page depends on
-// this script.
+// Delay mailto assembly to keep addresses out of static HTML and loaded DOM links.
+// Keep the resume address printable without adding it to DOM text.
 
-// Hostname the page was served from, minus "www."; falls back to the
-// canonical host in <meta property="og:url"> for undeployed hosts (localhost
-// previews) that have no domain of their own.
+// Local previews use the canonical host for the email domain.
 function emailDomain() {
   const served = location.hostname.replace(/^www\./, "");
   if (served.includes(".")) return served;
@@ -26,12 +16,31 @@ function emailDomain() {
 
 const domain = emailDomain();
 
+const INTERACTIONS = ["pointerenter", "focus", "touchstart", "mousedown", "contextmenu"];
+
 document.querySelectorAll("a[data-email-user]").forEach((link) => {
   if (!domain) return;
 
   const address = `${link.dataset.emailUser}@${domain}`;
-  link.href = `mailto:${address}`;
-  const show = link.dataset.emailShow === "true";
-  link.textContent = show ? address : link.dataset.emailLabel;
+  if (link.dataset.emailShow === "true") {
+    link.dataset.emailDomain = domain;
+    link.textContent = "";
+  } else {
+    link.textContent = link.dataset.emailLabel;
+  }
   link.closest(".email_link").hidden = false;
+
+  const assemble = () => {
+    link.href = `mailto:${address}`;
+  };
+
+  INTERACTIONS.forEach((event) => link.addEventListener(event, assemble, { once: true }));
+
+  // Programmatic clicks may bypass the pointer and focus events.
+  link.addEventListener("click", (event) => {
+    if (link.protocol === "mailto:") return;
+    event.preventDefault();
+    assemble();
+    window.location.href = link.href;
+  });
 });
