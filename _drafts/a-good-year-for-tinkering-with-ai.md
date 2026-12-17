@@ -1,6 +1,6 @@
 ---
 layout: post
-title: AI things I'm grateful for
+title: A good year for tinkering with AI
 categories: dev
 ---
 
