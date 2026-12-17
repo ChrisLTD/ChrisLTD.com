@@ -71,8 +71,7 @@ h6 {
   }
 }
 
-// Linked headings inside blog post bodies get an underline so they read as
-// clickable before hover; other headings (link lists, nav) rely on context.
+// Linked headings inside blog post bodies get an underline
 .post_content {
   h1 a,
   h2 a,
