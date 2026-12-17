@@ -480,8 +480,7 @@ iframe[src*="vimeo"] {
   }
 
   &--social {
-    // Footer badge: white disc with orange Lucide glyph, sized like the old filled icons.
-    // Stays white-on-orange in both themes because the footer chrome never changes.
+    // Footer badge: white disc with orange Lucide glyph
     box-sizing: content-box;
     width: 14px;
     height: 14px;
@@ -493,7 +492,7 @@ iframe[src*="vimeo"] {
   }
 
   // Glyphs built from closed shapes (LinkedIn) clog at that stroke weight,
-  // so draw them filled instead.
+  // so draw them filled instead
   &--solid {
     fill: currentColor;
     stroke-width: 0;

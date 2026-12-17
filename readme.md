@@ -10,23 +10,6 @@ Source for [chrisltd.com](https://chrisltd.com), a personal work + blog site by 
 - **Dart Sass** via `jekyll-sass-converter`, no separate build step.
 - **Zero client-side JavaScript.** No jQuery, no bundler, no minifier.
 
-## Theming (dark mode)
-
-Colors are declared once as CSS custom properties in `scss/_theme.scss`
-and referenced everywhere else as `var(--color-*)`. The `:root` block
-carries the original light palette; a `@media (prefers-color-scheme: dark)`
-block overrides the same tokens with dark values, so the site follows the
-OS setting with no JavaScript and no toggle. `color-scheme` is set on
-`:root` so form controls and scrollbars match.
-
-Two surfaces opt out of dark mode on purpose: `.resume` (a printable
-document) and `@media print`, both of which redeclare the light tokens on
-their own root. The orange header/footer stay orange in both modes.
-
-To change a color, edit the token in `_theme.scss` — don't hard-code
-hexes in partials. When adding a new color, add it to both the light and
-dark mixins at once.
-
 Deploys as a static site. Redirects live in `_redirects` (Netlify / Cloudflare Pages), mirrored in `.htaccess` and `vercel.json`; security headers live in `_headers`.
 
 ## Local dev
@@ -95,6 +78,21 @@ puts "hello"
 - `image`: share image path for `og:image`; defaults to `site.og_image` (`/img/og.png`).
 - `noindex: true`: emits a robots noindex tag instead of a canonical link. Pair with `sitemap: false`.
 - `permalink`: top-level pages set an extensionless permalink (`/about`, `/work`) so canonical URLs, `og:url` and the sitemap match the URLs the host serves.
+
+## Theming (dark mode)
+
+Colors are declared once as CSS custom properties in `scss/_theme.scss`
+and referenced everywhere else as `var(--color-*)`. The `:root` block
+carries the original light palette; a `@media (prefers-color-scheme: dark)`
+block overrides the same tokens with dark values, so the site follows the
+OS setting. `color-scheme` is set on
+`:root` so form controls and scrollbars match.
+
+To change a color, edit the token in `_theme.scss` — don't hard-code
+hexes in partials. When adding a new color, add it to both the light and
+dark mixins at once.
+
+
 
 ## Testing
 

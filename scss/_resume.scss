@@ -2,11 +2,11 @@
   $aside_padding: 120px;
 
   // The resume is a printable document, so it pins itself to the light palette
-  // (paper-white surface, dark ink, original orange links) even when the rest
-  // of the site is in dark mode. Redeclaring the tokens on the wrapper makes
-  // every descendant inherit the light values.
+  // (paper-white surface, dark ink, original orange links)
+  // Redeclaring tokens on the wrapper makes every descendant use light values.
   @include light-tokens;
   color-scheme: light;
+
   background: #fff;
   color: $bodycolor;
 

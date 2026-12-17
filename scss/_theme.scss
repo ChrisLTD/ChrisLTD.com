@@ -5,12 +5,7 @@
 // re-skinned from a single place. `_default.scss` only ever references the
 // `--color-*` / `--shadow-*` tokens below, never a literal color.
 //
-// The light set is the original site palette verbatim, so light mode renders
-// exactly as before. The dark set is applied automatically when the visitor's
-// OS asks for `prefers-color-scheme: dark`; there is no toggle and no JS.
-//
-// The orange header/footer stay orange in both modes: they are the brand
-// chrome, and a white logo + white nav read fine on it either way.
+// The orange header/footer stay orange in both modes
 
 @mixin light-tokens {
   // Brand chrome (header, footer, buttons)
