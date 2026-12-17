@@ -5,11 +5,14 @@
   X-Frame-Options: SAMEORIGIN
   Permissions-Policy: geolocation=(), microphone=(), camera=()
 
-# Font filenames never change, and the stylesheet URL carries a content
-# hash (?h=...), so both can be cached for a year. Do not add /img/* here:
-# those files are replaced in place under the same name.
+# Font filenames never change, and the stylesheet and script URLs carry a
+# content hash (?h=...), so all three can be cached for a year. Do not add
+# /img/* here: those files are replaced in place under the same name.
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
 
 /css/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/js/*
   Cache-Control: public, max-age=31536000, immutable

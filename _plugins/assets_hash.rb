@@ -1,7 +1,7 @@
-# Compute a stable per-build hash of the SCSS source tree and expose it
-# to Liquid as `site.assets_hash`. Templates append it as a query string
-# (`?h={{ site.assets_hash }}`) so browsers refetch styles.css only when
-# it actually changes, without any manual version bumping.
+# Compute a stable per-build hash of the SCSS and JS source trees and expose
+# it to Liquid as `site.assets_hash`. Templates append it as a query string
+# (`?h={{ site.assets_hash }}`) so browsers refetch styles.css and js/email.js
+# only when they actually change, without any manual version bumping.
 #
 # Runs at priority :highest so the value is available to every layout /
 # include that renders after it.
@@ -13,7 +13,7 @@ module AssetsHash
     priority :highest
     safe true
 
-    HASH_SOURCES = ["scss/**/*.scss"].freeze
+    HASH_SOURCES = ["scss/**/*.scss", "js/**/*.js"].freeze
     HASH_LEN = 8
 
     def generate(site)

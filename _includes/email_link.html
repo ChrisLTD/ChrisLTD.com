@@ -1,0 +1,15 @@
+{%- comment -%} Renders the contact link. Only the local part of the address lives in the markup; js/email.js fills in
+the domain from the hostname and reveals the row. Everything here ships inside a `hidden` wrapper so visitors without JS
+get no dead link, no stray icon, and no half-obfuscated address. Parameters: label — link text (default "Email") icon —
+precede the link with the mail icon (the About page does) show — display the assembled address instead of `label` (the
+resume does) {%- endcomment -%} {%- assign email_label = include.label | default: "Email" -%}
+<span class="email_link" hidden>
+  {%- if include.icon %}{% include icons/mail.svg %} {% endif -%}
+  <a
+    href="#"
+    data-email-user="chris"
+    data-email-label="{{ email_label }}"
+    data-email-show="{{ include.show | default: false }}"
+    >{{ email_label }}</a
+  >
+</span>
