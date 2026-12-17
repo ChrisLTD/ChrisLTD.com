@@ -8,14 +8,7 @@ description: "Chris Johnson’s blog: notes on frontend engineering, Apple platf
 {% for post in site.posts limit:10 %}
 
 <article>
-  <header>
-    <h1>
-      <a href="{{ post.url }}"><span class="title">{{ post.title }}</span></a>
-      <span class="date inner_subhead">{{ post.date | date: "%-1m/%-1d/%y" }}</span>
-    </h1>
-
-    <div class="author hide">By {{ site.author }}</div>
-  </header>
+  {% include post_header.html post=post link=true %}
 
   <div class="post_content">{{ post.content | rename_footnote_link: post.slug }}</div>
 </article>
@@ -23,5 +16,5 @@ description: "Chris Johnson’s blog: notes on frontend engineering, Apple platf
 {% endfor %}
 
 <div class="blog_navigation">
-  <a href="/blog/archive" class="button">Browse the blog archive <span aria-hidden="true">&#x27A1;</span></a>
+  <a href="/blog/archive" class="button">Browse the blog archive {% include icons/arrow-right.svg %}</a>
 </div>

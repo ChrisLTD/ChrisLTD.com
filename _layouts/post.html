@@ -4,20 +4,33 @@ class: blog
 ---
 
 <article>
-  <header>
-    <h1>
-      <span class="title">{{ page.title }}</span>
-      <span class="date inner_subhead">{{ page.date | date: "%-1m/%-1d/%y" }}</span>
-    </h1>
-    <div class="author hide">By {{ site.author }}</div>
-  </header>
+  {% include post_header.html post=page %}
 
   <div class="post_content">{{ content }}</div>
 </article>
 
-<div class="blog_navigation">
-  <a href="/blog/archive" class="button">Browse the blog archive <span aria-hidden="true">&#x27A1;</span></a>
-  <a href="https://itunes.apple.com/us/app/long-day-day-planner/id1062689795?ls=1&mt=8&at=11l5Li" class="button"
-    >Download my app Long Day <span aria-hidden="true">📱</span></a
-  >
-</div>
+<footer class="post_footer">
+  <p class="post_meta">
+    {% if page.categories.size > 0 %} Filed under {% for category in page.categories %}<a
+      href="/blog/category/{{ category | slugify }}/"
+      >{{ category }}</a
+    >{% unless forloop.last %}, {% endunless %}{% endfor %} · {% endif %} <a href="/blog/archive">Blog archive</a> ·
+    <a href="{{ site.feed_url }}">RSS</a>
+  </p>
+
+  {% if page.previous or page.next %}
+  <nav class="post_nav" aria-label="More posts">
+    {% if page.previous %}
+    <a href="{{ page.previous.url }}" class="post_nav__link post_nav__link--older" rel="prev">
+      <span class="post_nav__label">Older</span>
+      <span class="post_nav__title">{{ page.previous.title }}</span>
+    </a>
+    {% endif %} {% if page.next %}
+    <a href="{{ page.next.url }}" class="post_nav__link post_nav__link--newer" rel="next">
+      <span class="post_nav__label">Newer</span>
+      <span class="post_nav__title">{{ page.next.title }}</span>
+    </a>
+    {% endif %}
+  </nav>
+  {% endif %}
+</footer>

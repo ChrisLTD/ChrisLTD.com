@@ -3,59 +3,52 @@ layout: default
 class: home
 ---
 
-<div class="intro">
-  <div class="hr"></div>
-
-  <p>
-    Hello! My name is Chris Johnson and I'm a frontend engineer with a passion for building user experiences through the
-    intersection of web technology and design. I’ve led high-performing teams in delivering scalable, user-centric
-    applications. I mentor engineers to think beyond code, considering the broader user experience while maintaining
-    high standards for performance and accessibility. If you’d like to say hello,
-    <a href="/about">please get in touch</a>.
+<section class="hero">
+  <h1 class="hero__title">Hello! I’m Chris Johnson, a frontend engineer in New York City.</h1>
+  <p class="hero__lede">
+    I lead teams building fast, accessible web apps, and I care about the whole user experience, not just the code.
+    Currently founding engineer and frontend lead at <a href="https://www.measuredhq.com/">Measured Financial</a>.
   </p>
+  <p class="hero__actions">
+    <a href="/about" class="button">Get in touch {% include icons/arrow-right.svg %}</a>
+  </p>
+</section>
 
-  <div class="hr"></div>
-</div>
-<!--/.intro -->
+<section class="home_section">
+  <header class="section_head">
+    <h2>Recent writing</h2>
+    <a href="/blog" class="section_head__more">All posts {% include icons/arrow-right.svg %}</a>
+  </header>
 
-<div class="grid">
-  <div class="col-2-3">
-    <h1><a href="/work">Featured work</a></h1>
+  {% comment %} Yearly media diet posts are off-topic here; they stay on /blog and in the feed. {% endcomment %}
+  <ol class="post_list">
+    {% assign shown = 0 %} {% for post in site.posts %} {% unless post.categories contains "media-diet" %} {% if shown <
+    4 %} {% assign shown = shown | plus: 1 %}
+    <li>
+      <a href="{{ post.url }}" class="post_list__link">
+        <time class="post_list__date" datetime="{{ post.date | date_to_xmlschema }}"
+          >{{ post.date | date: "%b %-d, %Y" }}</time
+        >
+        <span class="post_list__body">
+          <h3 class="post_list__title">{{ post.title }}</h3>
+          <span class="post_list__excerpt"
+            >{{ post.excerpt | strip_footnote_refs | strip_html | strip_newlines | truncatewords: 30, '&hellip;'
+            }}</span
+          >
+        </span>
+      </a>
+    </li>
+    {% endif %} {% endunless %} {% endfor %}
+  </ol>
+</section>
 
-    <p>
-      Currently founding engineer and frontend lead at
-      <a href="https://www.measuredhq.com/">Measured Financial</a>.
-    </p>
+<section class="home_section">
+  <header class="section_head">
+    <h2>Selected work</h2>
+    <a href="/work" class="section_head__more">All work {% include icons/arrow-right.svg %}</a>
+  </header>
 
-    {% assign all_work = site.data.work.apps | concat: site.data.work.clients %} {% assign featured = "" | split: "" %}
-    {% for title in site.data.work.featured %} {% assign match = all_work | where: "title", title %} {% assign featured
-    = featured | concat: match %} {% endfor %} {% include work_grid.html items=featured hide_dates=true %}
-
-    <p><a href="/work" class="button button_small">See more work {% include icons/arrow-right.svg %}</a></p>
-  </div>
-  <!--/.content-->
-
-  <aside class="col-1-3">
-    <h1><a href="/blog">Blog posts</a></h1>
-
-    {% comment %} Yearly media diet posts are off-topic here; they stay on /blog and in the feed. {% endcomment %}
-    <ul class="link_list">
-      {% assign shown = 0 %} {% for post in site.posts %} {% unless post.categories contains "media-diet" %} {% if shown
-      < 4 %} {% assign shown = shown | plus: 1 %}
-      <li>
-        <a href="{{ post.url }}">
-          <h3>
-            <span class="title">{{ post.title }}</span>
-            <span class="inner_subhead">{{ post.date | date: "%-1m/%-1d/%y" }}</span>
-          </h3>
-          {{ post.content | strip_html | truncatewords: 16, ' &hellip;' }}
-        </a>
-      </li>
-      {% endif %} {% endunless %} {% endfor %}
-    </ul>
-
-    <a href="/blog" class="button button_small">Read more blog posts {% include icons/arrow-right.svg %}</a>
-  </aside>
-  <!--/.sidebar-->
-</div>
-<!--/.grid-->
+  {% assign all_work = site.data.work.apps | concat: site.data.work.clients %} {% assign featured = "" | split: "" %} {%
+  for title in site.data.work.featured %} {% assign match = all_work | where: "title", title %} {% assign featured =
+  featured | concat: match %} {% endfor %} {% include work_grid.html items=featured hide_dates=true %}
+</section>

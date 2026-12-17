@@ -1,0 +1,12 @@
+{% comment %} Shared by the post layout and the blog index. Pass `post`; add `link=true` to link the title. {%
+endcomment %}
+<header class="post_header">
+  <time class="post_date" datetime="{{ include.post.date | date_to_xmlschema }}"
+    >{{ include.post.date | date: "%B %-d, %Y" }}</time
+  >
+  <h1 class="post_title">
+    {% if include.link %}<a href="{{ include.post.url }}">{{ include.post.title }}</a>{% else %}{{ include.post.title
+    }}{% endif %}
+  </h1>
+  <div class="author hide">By {{ site.author }}</div>
+</header>

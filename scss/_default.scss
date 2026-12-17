@@ -165,7 +165,10 @@ h3 {
     font-family: $sans;
     text-transform: uppercase;
     font-weight: bold;
-    transition: color 500ms ease-out;
+    transition:
+      color 150ms ease-out,
+      background-color 150ms ease-out,
+      box-shadow 150ms ease-out;
     border-radius: 4px;
 
     @include respond-to("tablet") {
@@ -880,8 +883,9 @@ main {
   padding-bottom: 5px;
 }
 
+// 42rem keeps post text near 75 characters per line at the 18px reading size.
 .blog main .container {
-  max-width: 700px;
+  max-width: 42rem;
 }
 
 .blog_navigation {
@@ -928,10 +932,16 @@ main {
 
 .home .work_grid {
   margin-bottom: $gutter;
+  // Keep thumbnails small on phones so the section stays a glance, not a scroll.
+  grid-template-columns: repeat(2, 1fr);
 
-  // The homepage column is narrower than /work, so stop at two across.
+  // Four featured items: two rows of two, then a single row once there is room.
   @include respond-to("tablet-large") {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include respond-to("desktop") {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 
@@ -980,4 +990,232 @@ main {
       text-align: left;
     }
   }
+}
+
+/* PAGE TRANSITIONS
+================= */
+
+// Crossfade between pages in browsers that support cross-document view
+// transitions; everything else navigates as before.
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 180ms;
+  }
+}
+
+/* HOMEPAGE
+================= */
+
+.hero {
+  padding: 1.25rem 0 1.75rem;
+
+  @include respond-to("tablet") {
+    padding: 2.5rem 0 3rem;
+  }
+}
+
+.hero__title {
+  max-width: 17em;
+  margin: 0 0 0.4em;
+  font-size: clamp(1.9rem, 1.2rem + 3.4vw, 3.25rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.hero__lede {
+  max-width: 36em;
+  margin: 0 0 1.25em;
+  font-size: clamp(1.0625rem, 0.95rem + 0.7vw, 1.3125rem);
+  text-wrap: pretty;
+}
+
+.hero__actions {
+  margin: 0;
+
+  .button {
+    padding: 8px 14px;
+  }
+}
+
+.home_section {
+  margin-bottom: 2.5rem;
+  border-top: 3px solid var(--color-rule);
+}
+
+.section_head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1em;
+
+  h2 {
+    margin: 0.6em 0;
+  }
+}
+
+.section_head__more {
+  flex: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  .icon {
+    transition: transform 150ms ease-out;
+  }
+
+  &:hover .icon {
+    transform: translateX(3px);
+  }
+}
+
+.post_list {
+  @include vertical_list;
+
+  li + li {
+    border-top: 1px solid var(--color-rule);
+  }
+}
+
+.post_list__link {
+  display: block;
+  padding: 0.9em 0;
+  color: var(--color-text);
+  text-decoration: none;
+
+  @include respond-to("tablet") {
+    display: grid;
+    grid-template-columns: 8em 1fr;
+    gap: $gutter;
+    align-items: baseline;
+  }
+
+  &:hover .post_list__title {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.15em;
+  }
+}
+
+.post_list__date {
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-muted);
+}
+
+.post_list__body {
+  display: block;
+}
+
+.post_list__title {
+  margin: 0 0 0.15em;
+  font-size: 1.1875rem;
+  color: var(--color-accent);
+}
+
+.post_list__excerpt {
+  display: block;
+  max-width: 44em;
+}
+
+/* POSTS
+================= */
+
+.post_header {
+  margin: 0.75rem 0 1.25rem;
+
+  @include respond-to("tablet") {
+    margin-top: 1.5rem;
+  }
+}
+
+.post_date {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.post_title {
+  margin: 0.15em 0 0;
+  font-size: clamp(1.75rem, 1.4rem + 1.8vw, 2.5rem);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.post_content {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+
+  @include respond-to("tablet") {
+    font-size: 1.125rem;
+  }
+
+  // Code needs less room than prose to stay legible.
+  pre {
+    font-size: 0.8125em;
+    line-height: 1.5;
+  }
+}
+
+.post_footer {
+  margin-bottom: 1.5rem;
+}
+
+.post_meta {
+  margin: 0 0 1.25rem;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.post_nav {
+  display: grid;
+  gap: $gutter;
+  padding-top: 1rem;
+  border-top: 3px solid var(--color-rule);
+
+  @include respond-to("tablet") {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.post_nav__link {
+  display: block;
+  text-decoration: none;
+
+  &:hover .post_nav__title {
+    text-decoration: underline;
+  }
+
+  @include respond-to("tablet") {
+    &--newer {
+      grid-column: 2;
+      text-align: right;
+    }
+  }
+}
+
+.post_nav__label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.post_nav__title {
+  font-weight: 700;
 }

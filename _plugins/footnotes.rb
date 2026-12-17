@@ -19,6 +19,13 @@ module FootnoteLiquidFilters
 	def remove_footnote_link(input)
 		input.gsub(/ href=("|')#(fn|fnref):\S+\1/, '').gsub(/&#8617;/, '')
 	end
+
+	# Drops footnote reference markers entirely. Use before strip_html when
+	# building plain-text excerpts, where the bare number would otherwise
+	# run into the preceding word ("changing1").
+	def strip_footnote_refs(input)
+		input.to_s.gsub(%r{<sup[^>]*\bid=("|')fnref:[^>]*>.*?</sup>}m, '')
+	end
 end
 
 Liquid::Template.register_filter FootnoteLiquidFilters
