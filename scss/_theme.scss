@@ -1,21 +1,13 @@
 /* THEME
 ================= */
 
-// Colors are declared once here as custom properties so the whole site can be
-// re-skinned from a single place. `_default.scss` only ever references the
-// `--color-*` / `--shadow-*` tokens below, never a literal color.
-//
-// The orange header/footer stay orange in both modes
-
 @mixin light-tokens {
-  // Brand chrome (header, footer, buttons)
   --color-brand: #{$orange};
   --color-brand-ink: #fff;
   --color-brand-rule: rgba(255, 255, 255, 0.3);
   --color-nav-active-bg: #{$offwhite};
-  --color-nav-active-text: #{darken($orange, 4%)}; // matches --color-accent, 4.7:1 on the surface
+  --color-nav-active-text: #{darken($orange, 4%)}; // 4.7:1 contrast on the surface
 
-  // Page surface and ink
   --color-surface: #{$offwhite};
   --color-surface-alt: #fff;
   --color-text: #{$bodycolor};
@@ -23,7 +15,6 @@
   --color-accent: #{darken($orange, 4%)}; // 4.7:1 on the surface
   --color-alert: red;
 
-  // Rules, borders, overlays
   --color-rule: rgba(215, 72, 36, 0.2);
   --color-quote-border: rgba(0, 0, 0, 0.1);
   --color-image-border: #{$faintest_gray};
@@ -33,13 +24,11 @@
   --shadow-inset: rgba(0, 0, 0, 0.1);
   --color-focus-ring: rgba(215, 72, 36, 0.5);
 
-  // Code
   --color-code-inline: #845e33;
   --color-pre-bg: #{darken($gray, 5%)};
   --color-pre-text: #{$faint_gray};
   --color-blockquote: #{lighten($bodycolor, 15%)};
 
-  // Controls
   --color-button-bg: #{$orange};
   --color-button-bg-hover: #{darken($orange, 4%)};
   --color-button-ink: #fff;
@@ -52,24 +41,21 @@
 }
 
 @mixin dark-tokens {
-  // Brand chrome: the orange stays put (the logo and nav are white on it), but
-  // the active tab still demotes to the page color so it reads as a cut-out.
+  // Match the active tab to the page surface so it reads as a cutout.
   --color-brand: #{$orange};
   --color-brand-ink: #fff;
   --color-brand-rule: rgba(255, 255, 255, 0.3);
   --color-nav-active-bg: #1b1517;
   --color-nav-active-text: #f47b52;
 
-  // Page surface: a warm near-black in the same family as #373133, so the
-  // orange chrome doesn't feel pasted on. Text is the old off-white, lifted.
+  // Warm surfaces complement the orange header and footer.
   --color-surface: #1b1517;
   --color-surface-alt: #241d20;
   --color-text: #eae3de;
   --color-text-muted: #a39a98;
-  --color-accent: #f47b52; // lightened orange; 6.2:1 on the surface
+  --color-accent: #f47b52; // 6.2:1 contrast on the surface
   --color-alert: #ff6b6b;
 
-  // Rules are the accent at low alpha so dividers stay warm, not gray.
   --color-rule: rgba(244, 123, 82, 0.25);
   --color-quote-border: rgba(255, 255, 255, 0.18);
   --color-image-border: rgba(255, 255, 255, 0.14);
@@ -79,15 +65,12 @@
   --shadow-inset: rgba(0, 0, 0, 0.45);
   --color-focus-ring: rgba(244, 123, 82, 0.6);
 
-  // Code blocks are already dark (the Pygments theme was built for one), so
-  // they only need to sink a little below the dark surface.
   --color-code-inline: #d9a05b;
   --color-pre-bg: #120f10;
   --color-pre-text: #{$faint_gray};
   --color-blockquote: #b9aeab;
 
-  // Controls: the orange fill is too dark to carry white text legibly against
-  // a dark page, so flip to the light accent with dark ink (6.6:1).
+  // Dark ink on the light accent gives buttons 6.6:1 contrast.
   --color-button-bg: #f47b52;
   --color-button-bg-hover: #ff8f6b;
   --color-button-ink: #1b1517;

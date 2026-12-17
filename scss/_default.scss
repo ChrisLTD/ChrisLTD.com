@@ -35,17 +35,16 @@ a {
   color: var(--color-accent);
 }
 
-// normalize.scss leaves `a:focus { outline: thin dotted }` and removes it again
-// on :hover; a focus-visible ring gives keyboard users a clear target without
-// showing a box on mouse clicks.
+// Override normalize.scss, which removes the focus outline on hover.
 :focus-visible,
 a:focus-visible {
   outline: 2px solid var(--color-accent);
   outline-offset: 2px;
 }
 
-// The nav sits on the orange brand bar, where the accent orange is invisible.
-.main_nav :focus-visible {
+// The accent outline disappears against the orange header and footer.
+#header :focus-visible,
+#footer :focus-visible {
   outline-color: var(--color-brand-ink);
 }
 
@@ -333,8 +332,7 @@ main {
 }
 
 .intro {
-  // Small screens get a tighter intro so the work grid is reachable without a
-  // full screen of scrolling first.
+  // Keep the work grid within reach on small screens.
   font-size: 16px;
   background: var(--color-intro-bg);
 
@@ -500,7 +498,6 @@ iframe[src*="vimeo"] {
   }
 
   &--social {
-    // Footer badge: white disc with orange Lucide glyph
     box-sizing: content-box;
     width: 14px;
     height: 14px;

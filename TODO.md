@@ -26,11 +26,3 @@ contained.
   vendored normalize. Could be replaced with v8.x or a small modern
   reset (Andy Bell's `modern-css-reset`). Defer until ready to validate
   the resulting visual diff page by page.
-
-## Templates / structure
-
-- **`role="main"` on `<main>` element**: The CSS selectors in
-  `scss/_default.scss`, `scss/_print.scss`, and `scss/_resume.scss` target
-  `[role="main"]`. Phase 1 kept the redundant `role="main"` on the new
-  `<main>` element rather than rewrite the four CSS rules. Drop the role
-  attribute once those selectors are flipped to `main`.

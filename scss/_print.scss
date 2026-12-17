@@ -1,6 +1,4 @@
 @media print {
-  // Printing always uses the light palette, regardless of the OS theme or
-  // the screen's prefers-color-scheme setting.
   :root {
     @include light-tokens;
     color-scheme: light;
@@ -32,7 +30,9 @@
       content: " (" attr(href) ") ";
     }
 
-    a[rel="footnote"]:after {
+    // Unused email links still have a placeholder href when printed.
+    a[rel="footnote"]:after,
+    .email_link a:after {
       content: none;
     }
   }
