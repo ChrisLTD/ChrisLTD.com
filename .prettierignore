@@ -8,7 +8,3 @@ tests/visual/report-inline.html
 css/
 Gemfile.lock
 package-lock.json
-
-# The Liquid comment documents the include's parameters one per line, which
-# Prettier would reflow into a single unreadable paragraph.
-_includes/email_link.html
