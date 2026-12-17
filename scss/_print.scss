@@ -1,4 +1,11 @@
 @media print {
+  // Printing always uses the light palette, regardless of the OS theme or
+  // the screen's prefers-color-scheme setting.
+  :root {
+    @include light-tokens;
+    color-scheme: light;
+  }
+
   body {
     font-size: 12px;
   }

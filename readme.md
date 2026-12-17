@@ -10,6 +10,23 @@ Source for [chrisltd.com](https://chrisltd.com), a personal work + blog site by 
 - **Dart Sass** via `jekyll-sass-converter`, no separate build step.
 - **Zero client-side JavaScript.** No jQuery, no bundler, no minifier.
 
+## Theming (dark mode)
+
+Colors are declared once as CSS custom properties in `scss/_theme.scss`
+and referenced everywhere else as `var(--color-*)`. The `:root` block
+carries the original light palette; a `@media (prefers-color-scheme: dark)`
+block overrides the same tokens with dark values, so the site follows the
+OS setting with no JavaScript and no toggle. `color-scheme` is set on
+`:root` so form controls and scrollbars match.
+
+Two surfaces opt out of dark mode on purpose: `.resume` (a printable
+document) and `@media print`, both of which redeclare the light tokens on
+their own root. The orange header/footer stay orange in both modes.
+
+To change a color, edit the token in `_theme.scss` — don't hard-code
+hexes in partials. When adding a new color, add it to both the light and
+dark mixins at once.
+
 Deploys as a static site. Redirects live in `_redirects` (Netlify / Cloudflare Pages), mirrored in `.htaccess` and `vercel.json`; security headers live in `_headers`.
 
 ## Local dev
@@ -37,7 +54,8 @@ _posts/         Blog posts, one file per entry, organised by year
 _drafts/        Unpublished posts (require --drafts to render)
 _plugins/       Ruby Jekyll plugins (footnote helpers, RSS URL rewriter)
 scss/           SCSS partials; scss/styles.scss is the entry point that
-                Jekyll compiles to _site/css/styles.css
+                Jekyll compiles to _site/css/styles.css. Color tokens live
+                in scss/_theme.scss (light + dark via prefers-color-scheme).
 img/, fonts/    Static assets (img/work/ holds the Work page thumbnails;
                 fonts/ holds the self-hosted Libre Franklin files)
 _data/work.yml  Entries for the Work page and the homepage grid
