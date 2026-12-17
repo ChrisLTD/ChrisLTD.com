@@ -1,10 +1,5 @@
-{%- comment -%} Renders the obfuscated contact link. Visitors without JS
-get no link.
-Parameters:
-label — link text (default "Email")
-icon — precede the link with the mail icon (the About page does)
-show — display the assembled address instead of `label` (the resume does) {%- endcomment -%}
-{%- assign email_label = include.label | default: "Email" -%}
+{%- comment -%} Renders the obfuscated contact link. Visitors without JS get no link. {%- endcomment -%} {%- assign
+email_label = include.label | default: "Email" -%}
 <span class="email_link" hidden>
   {%- if include.icon %}{% include icons/mail.svg %} {% endif -%}
   <a
