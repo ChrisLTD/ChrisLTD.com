@@ -17,7 +17,7 @@ description: "Chris Johnson’s blog: notes on frontend engineering, Apple platf
     <div class="author hide">By {{ site.author }}</div>
   </header>
 
-  {{ post.content | rename_footnote_link: post.slug }}
+  <div class="post_content">{{ post.content | rename_footnote_link: post.slug }}</div>
 </article>
 
 {% endfor %}
