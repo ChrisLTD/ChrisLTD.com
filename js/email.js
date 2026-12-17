@@ -6,6 +6,12 @@
 //     <a href="#" data-email-user="chris" data-email-label="Email">Email</a>
 //   </span>
 //
+// The link is revealed on load, but its `mailto:` href is only assembled when
+// the visitor interacts with it — hover, focus, touch, or a click. A scraper
+// that just dumps the DOM after page load never sees the address, while
+// middle-click, "copy link address" and keyboard activation all still work
+// because the pointer or focus lands on the link first.
+//
 // Without JS the wrapper stays hidden, so nothing else on the page depends on
 // this script.
 
@@ -26,12 +32,31 @@ function emailDomain() {
 
 const domain = emailDomain();
 
+// Every event that can precede the browser following the link.
+const INTERACTIONS = ["pointerenter", "focus", "touchstart", "mousedown", "contextmenu"];
+
 document.querySelectorAll("a[data-email-user]").forEach((link) => {
   if (!domain) return;
 
   const address = `${link.dataset.emailUser}@${domain}`;
-  link.href = `mailto:${address}`;
+  // The resume shows the address as text because it gets printed; every other
+  // page shows just the word "Email".
   const show = link.dataset.emailShow === "true";
   link.textContent = show ? address : link.dataset.emailLabel;
   link.closest(".email_link").hidden = false;
+
+  const assemble = () => {
+    link.href = `mailto:${address}`;
+  };
+
+  INTERACTIONS.forEach((event) => link.addEventListener(event, assemble, { once: true }));
+
+  // Belt and braces: a click that reached the link without any of the events
+  // above still gets there.
+  link.addEventListener("click", (event) => {
+    if (link.protocol === "mailto:") return;
+    event.preventDefault();
+    assemble();
+    window.location.href = link.href;
+  });
 });
