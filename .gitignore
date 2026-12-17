@@ -13,7 +13,11 @@ deploy.sh
 .vscode
 node_modules/
 tests/visual/baselines/
+tests/visual/baselines-dark/
 tests/visual/current/
+tests/visual/current-dark/
 tests/visual/diff/
+tests/visual/diff-dark/
 tests/visual/report.html
+tests/visual/report-dark.html
 tests/visual/report-inline.html

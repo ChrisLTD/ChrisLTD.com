@@ -107,7 +107,7 @@ npm run visual:baseline        # capture reference PNGs against current state
 npm run visual:check           # diff against the baselines; opens report.html
 ```
 
-Baselines are gitignored. Generate them locally against whatever "before" state you want to compare to.
+Baselines are gitignored. Generate them locally against whatever "before" state you want to compare to. `npm run visual:baseline:dark` / `visual:check:dark` are the same harness with `prefers-color-scheme: dark` emulated; they write to `*-dark` folders so both palettes can be checked.
 
 `npm run links:internal` checks every internal link in the built `_site/` and works offline. `npm run links` checks every external link in the built site and lists the dead ones (needs open network access).
 

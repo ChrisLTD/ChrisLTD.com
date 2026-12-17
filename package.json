@@ -10,7 +10,9 @@
     "links": "node tests/links/check.mjs",
     "links:internal": "node tests/links/internal.mjs",
     "visual:baseline": "node tests/visual/snap.mjs --mode=baseline",
-    "visual:check": "node tests/visual/snap.mjs --mode=check"
+    "visual:check": "node tests/visual/snap.mjs --mode=check",
+    "visual:baseline:dark": "node tests/visual/snap.mjs --mode=baseline --scheme=dark",
+    "visual:check:dark": "node tests/visual/snap.mjs --mode=check --scheme=dark"
   },
   "devDependencies": {
     "@shopify/prettier-plugin-liquid": "^1.10.3",
