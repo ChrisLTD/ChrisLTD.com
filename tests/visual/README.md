@@ -20,6 +20,19 @@ npm run visual:check
 open tests/visual/report.html
 ```
 
+### Dark mode
+
+The harness can emulate the monitor's `prefers-color-scheme` setting. The
+dark variants write to their own folders so light and dark baselines can
+coexist:
+
+```sh
+npm run visual:baseline:dark    # -> tests/visual/baselines-dark/
+npm run visual:check:dark       # -> current-dark/, diff-dark/, report-dark.html
+```
+
+`--mode=baseline --scheme=dark` also accepts `light`, which is the default.
+
 ## What gets snapshotted
 
 `pages.json` lists the URLs + viewports. Current set covers homepage,

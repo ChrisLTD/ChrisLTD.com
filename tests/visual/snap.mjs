@@ -5,6 +5,12 @@
 //   --mode=baseline   Capture screenshots and write to tests/visual/baselines/.
 //   --mode=check      Capture screenshots to tests/visual/current/ and diff against baselines/.
 //                     Writes diff PNGs to tests/visual/diff/ and an HTML report to tests/visual/report.html.
+//
+// Colour scheme:
+//   --scheme=light    (default) Emulates prefers-color-scheme: light.
+//   --scheme=dark     Emulates prefers-color-scheme: dark; writes to baselines-dark/,
+//                     current-dark/, diff-dark/ and report-dark.html so both palettes
+//                     can be checked side by side without clobbering each other.
 
 import fs from "node:fs";
 import path from "node:path";
@@ -24,11 +30,13 @@ const args = Object.fromEntries(
   }),
 );
 const mode = args.mode === "baseline" ? "baseline" : "check";
+const scheme = args.scheme === "dark" ? "dark" : "light";
+const suffix = scheme === "dark" ? "-dark" : "";
 
-const baselineDir = path.join(ROOT, "baselines");
-const currentDir = path.join(ROOT, "current");
-const diffDir = path.join(ROOT, "diff");
-const reportPath = path.join(ROOT, "report.html");
+const baselineDir = path.join(ROOT, `baselines${suffix}`);
+const currentDir = path.join(ROOT, `current${suffix}`);
+const diffDir = path.join(ROOT, `diff${suffix}`);
+const reportPath = path.join(ROOT, `report${suffix}.html`);
 
 const outDir = mode === "baseline" ? baselineDir : currentDir;
 fs.mkdirSync(outDir, { recursive: true });
@@ -73,6 +81,7 @@ try {
       viewport: { width: viewport.width, height: viewport.height },
       deviceScaleFactor: 1,
       reducedMotion: "reduce",
+      colorScheme: scheme,
     });
     const page = await context.newPage();
     for (const p of config.pages) {

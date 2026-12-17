@@ -27,12 +27,12 @@ a img {
 body {
   font-family: $sans;
   line-height: $line_height;
-  background: $orange;
-  color: $bodycolor;
+  background: var(--color-brand);
+  color: var(--color-text);
 }
 
 a {
-  color: $orange;
+  color: var(--color-accent);
 }
 
 h1,
@@ -45,11 +45,11 @@ h6 {
   line-height: 1.3;
 
   a {
-    color: $bodycolor;
+    color: var(--color-text);
     text-decoration: none;
 
     &:hover {
-      color: $orange;
+      color: var(--color-accent);
     }
   }
 }
@@ -68,15 +68,15 @@ h3 {
 
 .inner_subhead {
   font-size: 75%;
-  color: $light_gray;
+  color: var(--color-text-muted);
 }
 
 .underline {
-  border-bottom: 3px solid rgba($orange, 0.2);
+  border-bottom: 3px solid var(--color-rule);
 }
 
 .overline {
-  border-top: 3px solid rgba($orange, 0.2);
+  border-top: 3px solid var(--color-rule);
 
   &.grid {
     padding-top: 0.5em;
@@ -84,11 +84,11 @@ h3 {
 }
 
 .alert {
-  color: red;
+  color: var(--color-alert);
 }
 
 @mixin img_border {
-  border: 1px solid $faintest_gray;
+  border: 1px solid var(--color-image-border);
   box-sizing: border-box;
 }
 
@@ -100,7 +100,7 @@ h3 {
   @include img_border;
   padding: 5px;
   border-radius: 3px;
-  background: #fff;
+  background: var(--color-surface-alt);
 }
 
 .padded_border {
@@ -114,13 +114,13 @@ h3 {
     font-size: 10px;
     font-weight: bold;
     text-transform: uppercase;
-    color: #fff;
+    color: var(--color-brand-ink);
     text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.1);
     letter-spacing: 1px;
   }
 
   .main_nav a {
-    color: #fff;
+    color: var(--color-brand-ink);
     text-decoration: none;
     font-family: $sans;
     text-transform: uppercase;
@@ -134,15 +134,15 @@ h3 {
 
     &:hover,
     &.active {
-      background: $offwhite;
-      color: $orange;
-      @include box_shadow(0, 1px, 0, $offwhite);
+      background: var(--color-nav-active-bg);
+      color: var(--color-nav-active-text);
+      @include box_shadow(0, 1px, 0, var(--color-nav-active-bg));
     }
   }
 }
 
 .logo:before {
-  color: #fff;
+  color: var(--color-brand-ink);
   font-style: italic;
   font-size: 200%;
 }
@@ -151,7 +151,7 @@ h3 {
 
 code {
   font-size: 95%;
-  color: #845e33;
+  color: var(--color-code-inline);
 }
 
 pre,
@@ -161,7 +161,7 @@ code {
 
 pre {
   padding-left: 0;
-  background: darken($gray, 5%);
+  background: var(--color-pre-bg);
   display: inline-block;
   width: 100%;
   -webkit-font-smoothing: antialiased;
@@ -173,7 +173,7 @@ pre {
     padding: $gutter;
     display: block;
     tab-size: 2;
-    color: $faint_gray;
+    color: var(--color-pre-text);
   }
 }
 
@@ -193,8 +193,8 @@ ol {
 
 blockquote {
   font-size: 90%;
-  color: lighten($bodycolor, 15%);
-  border-left: 3px solid rgba(0, 0, 0, 0.1);
+  color: var(--color-blockquote);
+  border-left: 3px solid var(--color-quote-border);
   margin-left: 0;
   padding-left: 1em;
   margin-right: 1em;
@@ -206,25 +206,25 @@ blockquote {
 }
 
 [role="main"] {
-  background: $offwhite;
+  background: var(--color-surface);
 }
 
 #footer {
   -webkit-font-smoothing: antialiased;
-  $border-style: 1px solid rgba(255, 255, 255, 0.3);
+  $border-style: 1px solid var(--color-brand-rule);
 
   a {
-    color: #fff;
+    color: var(--color-brand-ink);
   }
 
   .social_icons a {
-    color: #fff;
+    color: var(--color-brand-ink);
     text-decoration: none;
     font-size: 24px;
   }
 
   .copyright {
-    color: #fff;
+    color: var(--color-brand-ink);
     font-size: 14px;
 
     span + span {
@@ -234,7 +234,7 @@ blockquote {
 }
 
 .hr {
-  background: rgba($orange, 0.2);
+  background: var(--color-rule);
 }
 
 .blog {
@@ -251,7 +251,7 @@ blockquote {
   }
 
   article + article {
-    border-top: 3px solid rgba($orange, 0.2);
+    border-top: 3px solid var(--color-rule);
     padding-top: 1em;
   }
 
@@ -266,7 +266,7 @@ blockquote {
   }
 
   .footnotes {
-    border-top: 1px dashed rgba($orange, 0.2);
+    border-top: 1px dashed var(--color-rule);
     font-size: 80%;
 
     hr {
@@ -276,7 +276,7 @@ blockquote {
 }
 
 .work_section {
-  border-top: 3px solid rgba($orange, 0.2);
+  border-top: 3px solid var(--color-rule);
 }
 
 .work_grid {
@@ -295,7 +295,7 @@ blockquote {
 
 .work_grid__date {
   font-size: 75%;
-  color: $light_gray;
+  color: var(--color-text-muted);
   letter-spacing: 1px;
 }
 
@@ -320,7 +320,7 @@ blockquote {
 
 .intro {
   font-size: 19px;
-  background: rgba($orange, 0.05);
+  background: var(--color-intro-bg);
 
   @include respond-to("tablet") {
     font-size: 21px;
@@ -330,7 +330,7 @@ blockquote {
 .link_list {
   a {
     text-decoration: none;
-    color: $bodycolor;
+    color: var(--color-text);
     display: block;
     padding-bottom: 1em;
 
@@ -340,7 +340,7 @@ blockquote {
     h4,
     h5,
     h6 {
-      color: $orange;
+      color: var(--color-accent);
       margin-bottom: 0;
       margin-top: 0;
     }
@@ -362,13 +362,13 @@ blockquote {
 
   li + li a {
     padding-top: 1em;
-    border-top: 1px solid rgba($orange, 0.2);
+    border-top: 1px solid var(--color-rule);
   }
 }
 
 .button {
-  background: $orange;
-  color: #fff;
+  background: var(--color-button-bg);
+  color: var(--color-button-ink);
   text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.1);
   text-decoration: none;
   display: inline-block;
@@ -379,26 +379,26 @@ blockquote {
   line-height: $line_height;
   cursor: pointer;
   transition: all 200ms ease-out;
-  border: 1px solid $orange;
+  border: 1px solid var(--color-button-bg);
   margin-bottom: 4px;
 
   &:hover {
-    background: darken($orange, 4%);
-    border-color: darken($orange, 4%);
+    background: var(--color-button-bg-hover);
+    border-color: var(--color-button-bg-hover);
   }
 
   &.button_gray {
-    background: $light_gray;
-    border-color: $light_gray;
+    background: var(--color-button-gray);
+    border-color: var(--color-button-gray);
 
     &:hover {
-      background: darken($light_gray, 4%);
-      border-color: darken($light_gray, 4%);
+      background: var(--color-button-gray-hover);
+      border-color: var(--color-button-gray-hover);
     }
 
     &.active {
-      background: $orange;
-      border-color: $orange;
+      background: var(--color-button-bg);
+      border-color: var(--color-button-bg);
     }
   }
 
@@ -411,13 +411,15 @@ blockquote {
   padding: $button_input_padding;
   line-height: $line_height;
   border-radius: 4px;
-  border: 1px solid $light_gray;
-  @include box_shadow_inset(2px, 2px, 4px, rgba(0, 0, 0, 0.1));
+  border: 1px solid var(--color-input-border);
+  background: var(--color-input-bg);
+  color: var(--color-text);
+  @include box_shadow_inset(2px, 2px, 4px, var(--shadow-inset));
   box-sizing: border-box;
   outline: none;
 
   &:focus {
-    box-shadow: inset 0 0 5px rgba($orange, 0.5);
+    box-shadow: inset 0 0 5px var(--color-focus-ring);
   }
 }
 
@@ -433,16 +435,16 @@ blockquote {
     margin: 0 auto;
     padding: 1em;
     text-align: left;
-    background: rgba(255, 255, 255, 0.75);
+    background: var(--color-map-box);
     line-height: 2;
   }
 }
 
 .icon_list {
   a {
-    background: $gray;
+    background: var(--color-icon-tile-bg);
     font-weight: bold;
-    color: #fff;
+    color: var(--color-icon-tile-ink);
     text-decoration: none;
     -webkit-font-smoothing: antialiased;
     border-radius: 4em;
@@ -478,7 +480,7 @@ iframe[src*="vimeo"] {
   }
 
   &--social {
-    // Footer badge: white disc with orange Lucide glyph, sized like the old filled icons
+    // Footer badge: white disc with orange Lucide glyph
     box-sizing: content-box;
     width: 14px;
     height: 14px;
@@ -490,7 +492,7 @@ iframe[src*="vimeo"] {
   }
 
   // Glyphs built from closed shapes (LinkedIn) clog at that stroke weight,
-  // so draw them filled instead.
+  // so draw them filled instead
   &--solid {
     fill: currentColor;
     stroke-width: 0;
@@ -499,7 +501,7 @@ iframe[src*="vimeo"] {
   &--contact {
     margin-right: 6px;
     vertical-align: -0.2em;
-    color: $orange;
+    color: var(--color-accent);
   }
 }
 
@@ -545,19 +547,19 @@ iframe[src*="vimeo"] {
 .centered_blocks {
   li {
     text-align: left;
-    background: rgba(0, 0, 0, 0.05);
+    background: var(--color-tile-bg);
   }
 
   a {
     text-decoration: none;
-    border: 3px solid rgba($orange, 0.2);
+    border: 3px solid var(--color-rule);
     border-left: none;
     border-right: none;
     transition: all 100ms ease-in-out;
   }
 
   a:hover {
-    border-color: rgba($orange, 1);
+    border-color: var(--color-accent);
   }
 
   img {
@@ -576,7 +578,7 @@ iframe[src*="vimeo"] {
 
   p {
     font-size: 80%;
-    color: $bodycolor;
+    color: var(--color-text);
     margin: 0.15em 0 1em;
     padding-left: 10px;
     padding-right: 10px;
