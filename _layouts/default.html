@@ -48,6 +48,10 @@
     <link rel="preload" href="/fonts/libre-franklin-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/css/styles.css?h={{ site.assets_hash }}" />
     <!-- You can find the uncompressed SCSS file list at scss/styles.scss -->
+
+    {% for script in page.scripts %}
+    <script src="{{ script }}?h={{ site.assets_hash }}" defer></script>
+    {% endfor %}
   </head>
 
   <body class="{{ page.class }} {% if page.layout == 'post' %}blog{% endif %}">

@@ -3,6 +3,7 @@ layout: default
 title: Resume
 class: resume
 permalink: /resume
+scripts: [/js/email.js]
 noindex: true
 sitemap: false
 ---
@@ -18,7 +19,7 @@ sitemap: false
 
 <article class="aside_padding">
   <aside>Email</aside>
-  <a href="mailto:Chris@ChrisLTD.com">Chris@ChrisLTD.com</a>
+  {% include email_link.html show=true %}
 </article>
 
 <article class="aside_padding">

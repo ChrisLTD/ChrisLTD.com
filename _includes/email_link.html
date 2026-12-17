@@ -1,0 +1,12 @@
+{%- comment -%} Renders the obfuscated contact link. Visitors without JS get no link. {%- endcomment -%} {%- assign
+email_label = include.label | default: "Email" -%}
+<span class="email_link" hidden>
+  {%- if include.icon %}{% include icons/mail.svg %} {% endif -%}
+  <a
+    href="#"
+    data-email-user="chris"
+    data-email-label="{{ email_label }}"
+    data-email-show="{{ include.show | default: false }}"
+    >{{ email_label }}</a
+  >
+</span>

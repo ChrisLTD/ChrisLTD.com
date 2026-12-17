@@ -8,7 +8,7 @@ Source for [chrisltd.com](https://chrisltd.com), a personal work + blog site by 
 - **[kramdown](https://kramdown.gettalong.org/)** with **[Rouge](https://rouge.jneen.net/)**: Markdown + syntax highlighting.
 - **[jekyll-archives](https://github.com/jekyll/jekyll-archives)**: powers `/blog/category/…` pages.
 - **Dart Sass** via `jekyll-sass-converter`, no separate build step.
-- **Zero client-side JavaScript.** No jQuery, no bundler, no minifier.
+- **Minimal client-side JavaScript.** No jQuery, no bundler, no minifier.
 
 Deploys as a static site. Redirects live in `_redirects` (Netlify / Cloudflare Pages), mirrored in `.htaccess` and `vercel.json`; security headers live in `_headers`.
 
@@ -42,6 +42,7 @@ scss/           SCSS partials; scss/styles.scss is the entry point that
 img/, fonts/    Static assets (img/work/ holds the Work page thumbnails;
                 fonts/ holds the self-hosted Libre Franklin files)
 _data/work.yml  Entries for the Work page and the homepage grid
+js/email.js     Builds the contact mailto link at runtime (see "Contact link")
 _redirects      Netlify / Cloudflare Pages redirects
 _archive/       Unpublished screenshots from the old Portfolio and Projects pages
 _config.yml     Jekyll config (permalinks, sass, jekyll-archives, …)
@@ -78,6 +79,7 @@ puts "hello"
 - `image`: share image path for `og:image`; defaults to `site.og_image` (`/img/og.png`).
 - `noindex: true`: emits a robots noindex tag instead of a canonical link. Pair with `sitemap: false`.
 - `permalink`: top-level pages set an extensionless permalink (`/about`, `/work`) so canonical URLs, `og:url` and the sitemap match the URLs the host serves.
+- `scripts`: array of script paths the page needs, each emitted in `<head>` with `defer` and the build's content hash. Only /about and /resume list `[/js/email.js]`.
 
 ## Theming (dark mode)
 
@@ -91,8 +93,6 @@ OS setting. `color-scheme` is set on
 To change a color, edit the token in `_theme.scss` — don't hard-code
 hexes in partials. When adding a new color, add it to both the light and
 dark mixins at once.
-
-
 
 ## Testing
 
