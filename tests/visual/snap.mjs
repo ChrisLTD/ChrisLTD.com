@@ -6,11 +6,8 @@
 //   --mode=check      Capture screenshots to tests/visual/current/ and diff against baselines/.
 //                     Writes diff PNGs to tests/visual/diff/ and an HTML report to tests/visual/report.html.
 //
-// Colour scheme:
-//   --scheme=light    (default) Emulates prefers-color-scheme: light.
-//   --scheme=dark     Emulates prefers-color-scheme: dark; writes to baselines-dark/,
-//                     current-dark/, diff-dark/ and report-dark.html so both palettes
-//                     can be checked side by side without clobbering each other.
+// Colour scheme: --scheme=light (default) or --scheme=dark.
+// Dark captures use separate paths to preserve light baselines and reports.
 
 import fs from "node:fs";
 import path from "node:path";
