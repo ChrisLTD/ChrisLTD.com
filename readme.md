@@ -8,10 +8,7 @@ Source for [chrisltd.com](https://chrisltd.com), a personal work + blog site by 
 - **[kramdown](https://kramdown.gettalong.org/)** with **[Rouge](https://rouge.jneen.net/)**: Markdown + syntax highlighting.
 - **[jekyll-archives](https://github.com/jekyll/jekyll-archives)**: powers `/blog/category/…` pages.
 - **Dart Sass** via `jekyll-sass-converter`, no separate build step.
-- **Essentially no client-side JavaScript.** No jQuery, no bundler, no minifier.
-  The one exception is `js/email.js`, loaded on /about and /resume only, which
-  assembles the contact address at runtime so the full address never appears
-  in the HTML (see "Contact link").
+- **Minimal client-side JavaScript.** No jQuery, no bundler, no minifier.
 
 Deploys as a static site. Redirects live in `_redirects` (Netlify / Cloudflare Pages), mirrored in `.htaccess` and `vercel.json`; security headers live in `_headers`.
 
@@ -51,37 +48,6 @@ _archive/       Unpublished screenshots from the old Portfolio and Projects page
 _config.yml     Jekyll config (permalinks, sass, jekyll-archives, …)
 .htaccess       Apache redirects, cache headers, and security headers
 ```
-
-## Contact link
-
-The full contact address is deliberately absent from the published HTML.
-`_includes/email_link.html` renders a hidden wrapper around a link carrying
-only the local part:
-
-```html
-<span class="email_link" hidden>
-  <a href="#" data-email-user="chris" data-email-label="Email">Email</a>
-</span>
-```
-
-A page opts in by listing the script in its front matter:
-
-```yaml
-scripts: [/js/email.js]
-```
-
-`js/email.js` builds the address from `location.hostname` minus `www.`, so
-the link is right on chrisltd.com or on any domain the site is deployed to.
-On a host with no domain (localhost) it falls back to the host in
-`<meta property="og:url">`. The link text is the `label` parameter
-(default "Email"); pass `show=true` to the include to print the address
-instead — the resume does, because `_resume.scss` suppresses the printed
-href that `_print.scss` normally appends to every link, so there the
-address has to be visible text. Pass `icon=true` to put the mail icon in
-front of the link (the About page does). Because the wrapper ships `hidden`
-and only the pages that opt in load the script, visitors without JS get no
-link and no stray icon, and pages that never include the snippet render
-exactly as before.
 
 ## Authoring posts
 
